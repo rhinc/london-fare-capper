@@ -925,7 +925,11 @@ function App() {
       <section className="instructions-slot" aria-label="Usage instructions">
         <p>Budget your London public transport spending against TfL caps and Travelcards</p>
         <p>For rail journeys, input your origin and destination stations, then click 'Find single journey fare' to get the single fare </p>
-        <p>Powered by TfL open data</p>
+        <p>For bus journeys, use the 'Add bus journey' button at the top of each day. There is also a Hopper fare button for consecutive bus journeys within 1 hour. </p>
+        <p>Concessions currently supported: Adult, 18+ Student / Apprentice, 16+ Zip, 11-15 Zip, National Railcards.</p>
+        <p>-</p>
+        <p>Full concession coverage and stations beyond Greater London will be added soon!</p>
+        <p>Powered by TfL Open Data</p>
       </section>
       <section className="concession-picker" aria-label="Fare type and railcard">
         <label className="setting-label">
