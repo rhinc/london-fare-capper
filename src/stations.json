@@ -528,7 +528,7 @@
             "modes": "T"
         }
     ],
-    "St. Paul's": [
+    "St Paul's": [
         {
             "naptanId": "940GZZLUSPU",
             "zone": "1",
@@ -714,7 +714,7 @@
             "modes": "T"
         }
     ],
-    "King's Cross St. Pancras": [
+    "King's Cross St Pancras": [
         {
             "naptanId": "940GZZLUKSX",
             "zone": "1",
@@ -770,7 +770,7 @@
             "modes": "T"
         }
     ],
-    "St. James's Park": [
+    "St James's Park": [
         {
             "naptanId": "940GZZLUSJP",
             "zone": "1",
@@ -1274,7 +1274,7 @@
             "modes": "T"
         }
     ],
-    "St. John's Wood": [
+    "St John's Wood": [
         {
             "naptanId": "940GZZLUSJW",
             "zone": "2",
@@ -1489,7 +1489,7 @@
             "modes": "T"
         }
     ],
-    "Battersea Power": [
+    "Battersea Power Station": [
         {
             "naptanId": "940GZZBPSUST",
             "zone": "1",
@@ -3641,7 +3641,7 @@
     "London Fenchurch Street": [
         {
             "naptanId": "910GFENCHRS",
-            "zone": "C",
+            "zone": "1",
             "modes": "N"
         }
     ],

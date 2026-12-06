@@ -252,7 +252,6 @@ function FareResults({ result, start, end, addDays, onAdd }: {
           </div>
         </div>
       ))}
-      <p className="source-note">Fares supplied by Transport for London. Cash fares are not shown.</p>
     </section>
   );
 }
@@ -562,7 +561,12 @@ function BudgetLedger({ journeys, caps, concession, firstDay, onFirstDayChange, 
                             ) : (
                               <strong>{journey.from} {journey.to && <span>to</span>} {journey.to}</strong>
                             )}
-                            <small>{journey.mode}{journey.zones ? ` · Zone${journey.zones.includes('-') ? 's' : ''} ${journey.zones}` : ''} · {periodValue}{journey.capExcluded ? ' · Not included in caps' : ''}{journey.message ? ` · ${journey.message}` : ''}</small>
+                            <div className="journey-meta">
+                              <span>{isBus ? 'Bus' : 'Rail'}</span>
+                              {journey.zones && <span>Zone{journey.zones.includes('-') ? 's' : ''} {journey.zones}</span>}
+                              <span>{periodValue}{journey.capExcluded ? ' · Not included in caps' : ''}</span>
+                              {journey.message && <span>{journey.message}</span>}
+                            </div>
                           </div>
                           <div className="journey-right">
                             <div className="journey-actions">
@@ -586,7 +590,7 @@ function BudgetLedger({ journeys, caps, concession, firstDay, onFirstDayChange, 
                               </div>
                               <div className="journey-actions-row">
                                 <button type="button" onClick={() => onDuplicate(journey)}>Duplicate</button>
-                                <button type="button" onClick={() => onReverse(journey)} disabled={!journey.to}>Reverse</button>
+                                <button type="button" onClick={() => onReverse(journey)} disabled={!journey.to}>Add reverse</button>
                                 <button type="button" onClick={() => onRemove(journey.id)} aria-label="Remove journey">×</button>
                               </div>
                             </div>
@@ -791,7 +795,62 @@ function App() {
 
   useEffect(() => {
     if (start && end) void findFare();
-  }, [concession]);
+    if (journeys.length === 0) return;
+
+    let cancelled = false;
+    const busSingle = getConcessionCaps(caps, concession)?.bus?.single;
+
+    const refreshJourneys = async () => {
+      const uniquePairs = new Map<string, { from: string; to: string }>();
+      for (const journey of journeys) {
+        if (journey.to) {
+          const key = `${journey.from}\0${journey.to}`;
+          if (!uniquePairs.has(key)) uniquePairs.set(key, { from: journey.from, to: journey.to });
+        }
+      }
+
+      const fareCache = new Map<string, FareResult>();
+      await Promise.all(
+        [...uniquePairs.entries()].map(async ([key, pair]) => {
+          try {
+            const data = await requestFare(pair.from, pair.to, concession);
+            fareCache.set(key, data);
+          } catch {
+            // Keep existing fare if lookup fails for a pair
+          }
+        }),
+      );
+
+      if (cancelled) return;
+
+      setJourneys((current) => current.map((journey) => {
+        if (journey.mode === 'Bus') {
+          if (journey.time === 'Hopper fare' || busSingle === undefined) return journey;
+          return { ...journey, cost: busSingle };
+        }
+        if (!journey.to) return journey;
+        const fareResult = fareCache.get(`${journey.from}\0${journey.to}`);
+        if (!fareResult) return journey;
+        const routeHint = journey.routeName !== undefined
+          ? { name: journey.routeName, description: journey.routeDescription ?? '' }
+          : undefined;
+        const picked = chooseFare(fareResult, journey.time, routeHint);
+        if (!picked) return journey;
+        const capExcluded = isCapExcludedText(`${picked.route.name} ${picked.route.description} ${picked.fare.message}`);
+        return {
+          ...journey,
+          cost: Number(picked.fare.cost) || 0,
+          message: picked.fare.message,
+          capExcluded,
+        };
+      }));
+    };
+
+    void refreshJourneys();
+    return () => {
+      cancelled = true;
+    };
+  }, [concession.name]);
 
   const addJourney = async (fare: Fare, route: FareRoute, period: string, day: number) => {
     if (!start || !end) return;
@@ -924,7 +983,7 @@ function App() {
       </header>
       <section className="instructions-slot" aria-label="Usage instructions">
         <p>Budget your London public transport spending against TfL caps and Travelcards</p>
-        <p>For rail journeys, input your origin and destination stations, then click 'Find single journey fare' to get the single fare </p>
+        <p>For rail journeys, input your origin and destination stations, then click 'Find single journey fare' to get the single fare.</p>
         <p>For bus journeys, use the 'Add bus journey' button at the top of each day. There is also a Hopper fare button for consecutive bus journeys within 1 hour. </p>
         <p>Concessions currently supported: Adult, 18+ Student / Apprentice, 16+ Zip, 11-15 Zip, National Railcards.</p>
         <p>-</p>
