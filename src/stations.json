@@ -18,6 +18,11 @@
             "naptanId": "940GZZLUEAC",
             "zone": "1/2",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GELPHNAC",
+            "zone": "1/2",
+            "modes": "N"
         }
     ],
     "Embankment": [
@@ -168,6 +173,11 @@
             "naptanId": "940GZZLUQPS",
             "zone": "2",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GQPRK",
+            "zone": "2",
+            "modes": "N"
         }
     ],
     "Regent's Park": [
@@ -348,6 +358,11 @@
             "naptanId": "940GZZLUGFD",
             "zone": "4",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GGFORD",
+            "zone": "4",
+            "modes": "N"
         }
     ],
     "Grange Hill": [
@@ -519,6 +534,11 @@
             "naptanId": "940GZZLUSBC",
             "zone": "2",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GSHPDSB",
+            "zone": "2",
+            "modes": "N"
         }
     ],
     "Snaresbrook": [
@@ -540,6 +560,11 @@
             "naptanId": "940GZZLUSRP",
             "zone": "5",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GSRUISLP",
+            "zone": "5",
+            "modes": "N"
         }
     ],
     "Stratford": [
@@ -604,6 +629,11 @@
             "naptanId": "940GZZLUWRP",
             "zone": "6",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GWRUISLP",
+            "zone": "6",
+            "modes": "N"
         }
     ],
     "Wanstead": [
@@ -740,6 +770,11 @@
             "naptanId": "940GZZLUMGT",
             "zone": "1",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GMRGT",
+            "zone": "1",
+            "modes": "N"
         }
     ],
     "Monument": [
@@ -1116,6 +1151,11 @@
             "naptanId": "940GZZDLWHM",
             "zone": "2/3",
             "modes": "D"
+        },
+        {
+            "naptanId": "910GWHAMHL",
+            "zone": "2/3",
+            "modes": "N"
         }
     ],
     "Wimbledon": [
@@ -1123,6 +1163,11 @@
             "naptanId": "940GZZLUWIM",
             "zone": "3",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GWIMBLDN",
+            "zone": "3",
+            "modes": "N"
         }
     ],
     "Wimbledon Park": [
@@ -1251,6 +1296,11 @@
             "naptanId": "940GZZLULNB",
             "zone": "1",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GLNDNBDC",
+            "zone": "1",
+            "modes": "N"
         }
     ],
     "Neasden": [
@@ -1382,6 +1432,11 @@
             "naptanId": "940GZZLUHOH",
             "zone": "5",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GHAROOTH",
+            "zone": "5",
+            "modes": "N"
         }
     ],
     "Ickenham": [
@@ -1515,6 +1570,11 @@
             "naptanId": "940GZZLUBLM",
             "zone": "3",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GBALHAM",
+            "zone": "3",
+            "modes": "N"
         }
     ],
     "Borough": [
@@ -1681,6 +1741,11 @@
             "naptanId": "940GZZLUKSH",
             "zone": "2",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GKNTSHTN",
+            "zone": "2",
+            "modes": "N"
         }
     ],
     "Leicester Square": [
@@ -1716,6 +1781,11 @@
             "naptanId": "940GZZLUODS",
             "zone": "1",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GOLDST",
+            "zone": "1",
+            "modes": "N"
         }
     ],
     "Oval": [
@@ -1856,6 +1926,11 @@
             "naptanId": "940GZZLUFPK",
             "zone": "2",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GFNPK",
+            "zone": "2",
+            "modes": "N"
         }
     ],
     "Hatton Cross": [
@@ -2043,6 +2118,11 @@
             "naptanId": "940GZZLUBXN",
             "zone": "2",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GBRIXTON",
+            "zone": "2",
+            "modes": "N"
         }
     ],
     "Highbury & Islington": [
@@ -2081,6 +2161,11 @@
             "naptanId": "940GZZLUTMH",
             "zone": "3",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GTTNHMHL",
+            "zone": "3",
+            "modes": "N"
         }
     ],
     "Vauxhall": [
@@ -2088,6 +2173,11 @@
             "naptanId": "940GZZLUVXL",
             "zone": "1/2",
             "modes": "T"
+        },
+        {
+            "naptanId": "910GVAUXHLM",
+            "zone": "1/2",
+            "modes": "N"
         }
     ],
     "Walthamstow Central": [
@@ -2254,6 +2344,11 @@
             "naptanId": "940GZZDLLEW",
             "zone": "2/3",
             "modes": "D"
+        },
+        {
+            "naptanId": "910GLEWISHM",
+            "zone": "2/3",
+            "modes": "N"
         }
     ],
     "Limehouse": [
@@ -2261,6 +2356,11 @@
             "naptanId": "940GZZDLLIM",
             "zone": "2",
             "modes": "D"
+        },
+        {
+            "naptanId": "910GLIMHSE",
+            "zone": "2",
+            "modes": "N"
         }
     ],
     "Mudchute": [
@@ -2336,6 +2436,11 @@
             "naptanId": "940GZZDLSIT",
             "zone": "2/3",
             "modes": "D"
+        },
+        {
+            "naptanId": "910GSTFODOM",
+            "zone": "2/3",
+            "modes": "N"
         }
     ],
     "South Quay": [
@@ -2378,6 +2483,11 @@
             "naptanId": "940GZZDLWLA",
             "zone": "4",
             "modes": "D"
+        },
+        {
+            "naptanId": "910GWOLWCHA",
+            "zone": "4",
+            "modes": "N"
         }
     ],
     "West Silvertown": [
