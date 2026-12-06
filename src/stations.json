@@ -1,1 +1,4495 @@
-{"Baker Street": [{"naptanId": "940GZZLUBST", "zone": "1", "modes": "T"}], "Charing Cross": [{"naptanId": "940GZZLUCHX", "zone": "1", "modes": "T"}], "Elephant & Castle": [{"naptanId": "940GZZLUEAC", "zone": "1/2", "modes": "T"}, {"naptanId": "910GELPHNAC", "zone": "1/2", "modes": "N"}], "Embankment": [{"naptanId": "940GZZLUEMB", "zone": "1", "modes": "T"}], "Edgware Road (Bakerloo)": [{"naptanId": "940GZZLUERB", "zone": "1", "modes": "T"}], "Harrow & Wealdstone": [{"naptanId": "940GZZLUHAW", "zone": "5", "modes": "T"}, {"naptanId": "910GHROW", "zone": "5", "modes": "ON"}], "Harlesden": [{"naptanId": "940GZZLUHSN", "zone": "3", "modes": "T"}, {"naptanId": "910GHARLSDN", "zone": "3", "modes": "ON"}], "Kenton": [{"naptanId": "940GZZLUKEN", "zone": "4", "modes": "T"}, {"naptanId": "910GKTON", "zone": "4", "modes": "ON"}], "Kilburn Park": [{"naptanId": "940GZZLUKPK", "zone": "2", "modes": "T"}], "Kensal Green": [{"naptanId": "940GZZLUKSL", "zone": "2", "modes": "T"}, {"naptanId": "910GKENSLG", "zone": "2", "modes": "ON"}], "Lambeth North": [{"naptanId": "940GZZLULBN", "zone": "1", "modes": "T"}], "Maida Vale": [{"naptanId": "940GZZLUMVL", "zone": "2", "modes": "T"}], "Marylebone": [{"naptanId": "940GZZLUMYB", "zone": "1", "modes": "T"}], "North Wembley": [{"naptanId": "940GZZLUNWY", "zone": "4", "modes": "T"}, {"naptanId": "910GNWEMBLY", "zone": "4", "modes": "ON"}], "Oxford Circus": [{"naptanId": "940GZZLUOXC", "zone": "1", "modes": "T"}], "Paddington": [{"naptanId": "940GZZLUPAC", "zone": "1", "modes": "T"}, {"naptanId": "910GPADTLL", "zone": "1", "modes": "E"}, {"naptanId": "910GPADTON", "zone": "1", "modes": "E"}], "Piccadilly Circus": [{"naptanId": "940GZZLUPCC", "zone": "1", "modes": "T"}], "Queen's Park": [{"naptanId": "940GZZLUQPS", "zone": "2", "modes": "T"}, {"naptanId": "910GQPRK", "zone": "2", "modes": "N"}], "Regent's Park": [{"naptanId": "940GZZLURGP", "zone": "1", "modes": "T"}], "Stonebridge Park": [{"naptanId": "940GZZLUSGP", "zone": "3", "modes": "T"}, {"naptanId": "910GSTNBGPK", "zone": "3", "modes": "ON"}], "South Kenton": [{"naptanId": "940GZZLUSKT", "zone": "4", "modes": "T"}, {"naptanId": "910GSKENTON", "zone": "4", "modes": "ON"}], "Willesden Junction": [{"naptanId": "940GZZLUWJN", "zone": "2/3", "modes": "T"}, {"naptanId": "910GWLSDJHL", "zone": "2/3", "modes": "ON"}], "Warwick Avenue": [{"naptanId": "940GZZLUWKA", "zone": "2", "modes": "T"}], "Waterloo": [{"naptanId": "940GZZLUWLO", "zone": "1", "modes": "T"}], "Wembley Central": [{"naptanId": "940GZZLUWYC", "zone": "4", "modes": "T"}, {"naptanId": "910GWMBY", "zone": "4", "modes": "ON"}], "Barkingside": [{"naptanId": "940GZZLUBKE", "zone": "4", "modes": "T"}], "Buckhurst Hill": [{"naptanId": "940GZZLUBKH", "zone": "5", "modes": "T"}], "Bethnal Green": [{"naptanId": "940GZZLUBLG", "zone": "2", "modes": "T"}, {"naptanId": "910GBTHNLGR", "zone": "2", "modes": "ON"}], "Bond Street": [{"naptanId": "940GZZLUBND", "zone": "1", "modes": "T"}, {"naptanId": "910GBONDST", "zone": "1", "modes": "E"}], "Bank": [{"naptanId": "940GZZLUBNK", "zone": "1", "modes": "T"}, {"naptanId": "940GZZDLBNK", "zone": "1", "modes": "D"}], "Chancery Lane": [{"naptanId": "940GZZLUCHL", "zone": "1", "modes": "T"}], "Chigwell": [{"naptanId": "940GZZLUCWL", "zone": "4", "modes": "T"}], "Debden": [{"naptanId": "940GZZLUDBN", "zone": "6", "modes": "T"}], "East Acton": [{"naptanId": "940GZZLUEAN", "zone": "2", "modes": "T"}], "Ealing Broadway": [{"naptanId": "940GZZLUEBY", "zone": "3", "modes": "T"}, {"naptanId": "910GEALINGB", "zone": "3", "modes": "EN"}], "Epping": [{"naptanId": "940GZZLUEPG", "zone": "6", "modes": "T"}], "Fairlop": [{"naptanId": "940GZZLUFLP", "zone": "4", "modes": "T"}], "Greenford": [{"naptanId": "940GZZLUGFD", "zone": "4", "modes": "T"}, {"naptanId": "910GGFORD", "zone": "4", "modes": "N"}], "Grange Hill": [{"naptanId": "940GZZLUGGH", "zone": "4", "modes": "T"}], "Gants Hill": [{"naptanId": "940GZZLUGTH", "zone": "4", "modes": "T"}], "Holborn": [{"naptanId": "940GZZLUHBN", "zone": "1", "modes": "T"}], "Hanger Lane": [{"naptanId": "940GZZLUHGR", "zone": "3", "modes": "T"}], "Hainault": [{"naptanId": "940GZZLUHLT", "zone": "4", "modes": "T"}], "Holland Park": [{"naptanId": "940GZZLUHPK", "zone": "2", "modes": "T"}], "Loughton": [{"naptanId": "940GZZLULGN", "zone": "6", "modes": "T"}], "Lancaster Gate": [{"naptanId": "940GZZLULGT", "zone": "1", "modes": "T"}], "Liverpool Street": [{"naptanId": "940GZZLULVT", "zone": "1", "modes": "T"}, {"naptanId": "910GLIVST", "zone": "1", "modes": "OE"}, {"naptanId": "910GLIVSTLL", "zone": "1", "modes": "E"}], "Leyton": [{"naptanId": "940GZZLULYN", "zone": "3", "modes": "T"}], "Leytonstone": [{"naptanId": "940GZZLULYS", "zone": "3/4", "modes": "T"}], "Marble Arch": [{"naptanId": "940GZZLUMBA", "zone": "1", "modes": "T"}], "Mile End": [{"naptanId": "940GZZLUMED", "zone": "2", "modes": "T"}], "North Acton": [{"naptanId": "940GZZLUNAN", "zone": "2/3", "modes": "T"}], "Newbury Park": [{"naptanId": "940GZZLUNBP", "zone": "4", "modes": "T"}], "Notting Hill Gate": [{"naptanId": "940GZZLUNHG", "zone": "1/2", "modes": "T"}], "Northolt": [{"naptanId": "940GZZLUNHT", "zone": "5", "modes": "T"}], "Perivale": [{"naptanId": "940GZZLUPVL", "zone": "4", "modes": "T"}], "Queensway": [{"naptanId": "940GZZLUQWY", "zone": "1", "modes": "T"}], "Redbridge": [{"naptanId": "940GZZLURBG", "zone": "4", "modes": "T"}], "Ruislip Gardens": [{"naptanId": "940GZZLURSG", "zone": "5", "modes": "T"}], "Roding Valley": [{"naptanId": "940GZZLURVY", "zone": "4", "modes": "T"}], "Shepherd's Bush (Central)": [{"naptanId": "940GZZLUSBC", "zone": "2", "modes": "T"}], "Snaresbrook": [{"naptanId": "940GZZLUSNB", "zone": "4", "modes": "T"}], "St. Paul's": [{"naptanId": "940GZZLUSPU", "zone": "1", "modes": "T"}], "South Ruislip": [{"naptanId": "940GZZLUSRP", "zone": "5", "modes": "T"}, {"naptanId": "910GSRUISLP", "zone": "5", "modes": "N"}], "Stratford": [{"naptanId": "940GZZLUSTD", "zone": "2/3", "modes": "T"}, {"naptanId": "940GZZDLSTD", "zone": "2/3", "modes": "D"}, {"naptanId": "910GSTFD", "zone": "2/3", "modes": "OEN"}], "South Woodford": [{"naptanId": "940GZZLUSWF", "zone": "4", "modes": "T"}], "Tottenham Court Road": [{"naptanId": "940GZZLUTCR", "zone": "1", "modes": "T"}, {"naptanId": "910GTOTCTRD", "zone": "1", "modes": "E"}], "Theydon Bois": [{"naptanId": "940GZZLUTHB", "zone": "6", "modes": "T"}], "White City": [{"naptanId": "940GZZLUWCY", "zone": "2", "modes": "T"}], "Woodford": [{"naptanId": "940GZZLUWOF", "zone": "4", "modes": "T"}], "West Ruislip": [{"naptanId": "940GZZLUWRP", "zone": "6", "modes": "T"}, {"naptanId": "910GWRUISLP", "zone": "6", "modes": "N"}], "Wanstead": [{"naptanId": "940GZZLUWSD", "zone": "4", "modes": "T"}], "West Acton": [{"naptanId": "940GZZLUWTA", "zone": "3", "modes": "T"}], "Aldgate": [{"naptanId": "940GZZLUALD", "zone": "1", "modes": "T"}], "Barbican": [{"naptanId": "940GZZLUBBN", "zone": "1", "modes": "T"}], "Blackfriars": [{"naptanId": "940GZZLUBKF", "zone": "1", "modes": "T"}], "Bayswater": [{"naptanId": "940GZZLUBWT", "zone": "1", "modes": "T"}], "Cannon Street": [{"naptanId": "940GZZLUCST", "zone": "1", "modes": "T"}], "Edgware Road (Circle Line)": [{"naptanId": "940GZZLUERC", "zone": "1", "modes": "T"}], "Euston Square": [{"naptanId": "940GZZLUESQ", "zone": "1", "modes": "T"}], "Farringdon": [{"naptanId": "940GZZLUFCN", "zone": "1", "modes": "T"}, {"naptanId": "910GFRNDXR", "zone": "1", "modes": "E"}], "Goldhawk Road": [{"naptanId": "940GZZLUGHK", "zone": "2", "modes": "T"}], "Great Portland Street": [{"naptanId": "940GZZLUGPS", "zone": "1", "modes": "T"}], "Gloucester Road": [{"naptanId": "940GZZLUGTR", "zone": "1", "modes": "T"}], "Hammersmith (H&C Line)": [{"naptanId": "940GZZLUHSC", "zone": "2", "modes": "T"}], "High Street Kensington": [{"naptanId": "940GZZLUHSK", "zone": "1", "modes": "T"}], "King's Cross St. Pancras": [{"naptanId": "940GZZLUKSX", "zone": "1", "modes": "T"}], "Ladbroke Grove": [{"naptanId": "940GZZLULAD", "zone": "2", "modes": "T"}], "Latimer Road": [{"naptanId": "940GZZLULRD", "zone": "2", "modes": "T"}], "Moorgate": [{"naptanId": "940GZZLUMGT", "zone": "1", "modes": "T"}], "Monument": [{"naptanId": "940GZZLUMMT", "zone": "1", "modes": "T"}], "Mansion House": [{"naptanId": "940GZZLUMSH", "zone": "1", "modes": "T"}], "Paddington (H&C Line)": [{"naptanId": "940GZZLUPAH", "zone": "1", "modes": "T"}], "Royal Oak": [{"naptanId": "940GZZLURYO", "zone": "2", "modes": "T"}], "Shepherd's Bush Market": [{"naptanId": "940GZZLUSBM", "zone": "2", "modes": "T"}], "St. James's Park": [{"naptanId": "940GZZLUSJP", "zone": "1", "modes": "T"}], "South Kensington": [{"naptanId": "940GZZLUSKS", "zone": "1", "modes": "T"}], "Sloane Square": [{"naptanId": "940GZZLUSSQ", "zone": "1", "modes": "T"}], "Temple": [{"naptanId": "940GZZLUTMP", "zone": "1", "modes": "T"}], "Tower Hill": [{"naptanId": "940GZZLUTWH", "zone": "1", "modes": "T"}], "Victoria": [{"naptanId": "940GZZLUVIC", "zone": "1", "modes": "T"}], "Wood Lane": [{"naptanId": "940GZZLUWLA", "zone": "2", "modes": "T"}], "Westminster": [{"naptanId": "940GZZLUWSM", "zone": "1", "modes": "T"}], "Westbourne Park": [{"naptanId": "940GZZLUWSP", "zone": "2", "modes": "T"}], "Acton Town": [{"naptanId": "940GZZLUACT", "zone": "3", "modes": "T"}], "Aldgate East": [{"naptanId": "940GZZLUADE", "zone": "1", "modes": "T"}], "Bromley-by-Bow": [{"naptanId": "940GZZLUBBB", "zone": "2/3", "modes": "T"}], "Becontree": [{"naptanId": "940GZZLUBEC", "zone": "5", "modes": "T"}], "Barking": [{"naptanId": "940GZZLUBKG", "zone": "4", "modes": "T"}, {"naptanId": "910GBARKING", "zone": "4", "modes": "ON"}], "Barons Court": [{"naptanId": "940GZZLUBSC", "zone": "2", "modes": "T"}], "Bow Road": [{"naptanId": "940GZZLUBWR", "zone": "2", "modes": "T"}], "Chiswick Park": [{"naptanId": "940GZZLUCWP", "zone": "3", "modes": "T"}], "Dagenham East": [{"naptanId": "940GZZLUDGE", "zone": "5", "modes": "T"}], "Dagenham Heathway": [{"naptanId": "940GZZLUDGY", "zone": "5", "modes": "T"}], "Ealing Common": [{"naptanId": "940GZZLUECM", "zone": "3", "modes": "T"}], "Earl's Court": [{"naptanId": "940GZZLUECT", "zone": "1/2", "modes": "T"}], "East Ham": [{"naptanId": "940GZZLUEHM", "zone": "3/4", "modes": "T"}], "Elm Park": [{"naptanId": "940GZZLUEPK", "zone": "6", "modes": "T"}], "East Putney": [{"naptanId": "940GZZLUEPY", "zone": "2/3", "modes": "T"}], "Fulham Broadway": [{"naptanId": "940GZZLUFBY", "zone": "2", "modes": "T"}], "Gunnersbury": [{"naptanId": "940GZZLUGBY", "zone": "3", "modes": "T"}, {"naptanId": "910GGNRSBRY", "zone": "3", "modes": "ON"}], "Hornchurch": [{"naptanId": "940GZZLUHCH", "zone": "6", "modes": "T"}], "Hammersmith (Dist&Picc Line)": [{"naptanId": "940GZZLUHSD", "zone": "2", "modes": "T"}], "Kensington (Olympia)": [{"naptanId": "940GZZLUKOY", "zone": "2", "modes": "T"}, {"naptanId": "910GKENOLYM", "zone": "2", "modes": "ON"}], "Kew Gardens": [{"naptanId": "940GZZLUKWG", "zone": "3/4", "modes": "T"}, {"naptanId": "910GKEWGRDN", "zone": "3/4", "modes": "ON"}], "Plaistow": [{"naptanId": "940GZZLUPLW", "zone": "3", "modes": "T"}], "Parsons Green": [{"naptanId": "940GZZLUPSG", "zone": "2", "modes": "T"}], "Putney Bridge": [{"naptanId": "940GZZLUPYB", "zone": "2", "modes": "T"}], "Richmond": [{"naptanId": "940GZZLURMD", "zone": "4", "modes": "T"}, {"naptanId": "910GRICHMND", "zone": "4", "modes": "ON"}], "Ravenscourt Park": [{"naptanId": "940GZZLURVP", "zone": "2", "modes": "T"}], "Stamford Brook": [{"naptanId": "940GZZLUSFB", "zone": "2", "modes": "T"}], "Southfields": [{"naptanId": "940GZZLUSFS", "zone": "3", "modes": "T"}], "Stepney Green": [{"naptanId": "940GZZLUSGN", "zone": "2", "modes": "T"}], "Turnham Green": [{"naptanId": "940GZZLUTNG", "zone": "2/3", "modes": "T"}], "Upminster Bridge": [{"naptanId": "940GZZLUUPB", "zone": "6", "modes": "T"}], "Upton Park": [{"naptanId": "940GZZLUUPK", "zone": "3", "modes": "T"}], "Upminster": [{"naptanId": "940GZZLUUPM", "zone": "6", "modes": "T"}, {"naptanId": "910GUPMNSTR", "zone": "6", "modes": "ON"}], "Upney": [{"naptanId": "940GZZLUUPY", "zone": "4", "modes": "T"}], "West Brompton": [{"naptanId": "940GZZLUWBN", "zone": "2", "modes": "T"}, {"naptanId": "910GWBRMPTN", "zone": "2", "modes": "ON"}], "West Ham": [{"naptanId": "940GZZLUWHM", "zone": "2/3", "modes": "T"}, {"naptanId": "940GZZDLWHM", "zone": "2/3", "modes": "D"}, {"naptanId": "910GWHAMHL", "zone": "2/3", "modes": "N"}], "Wimbledon": [{"naptanId": "940GZZLUWIM", "zone": "3", "modes": "T"}, {"naptanId": "910GWIMBLDN", "zone": "3", "modes": "N"}], "Wimbledon Park": [{"naptanId": "940GZZLUWIP", "zone": "3", "modes": "T"}], "West Kensington": [{"naptanId": "940GZZLUWKN", "zone": "2", "modes": "T"}], "Whitechapel": [{"naptanId": "940GZZLUWPL", "zone": "2", "modes": "T"}, {"naptanId": "910GWCHAPEL", "zone": "2", "modes": "ON"}, {"naptanId": "910GWCHAPXR", "zone": "2", "modes": "E"}], "Bermondsey": [{"naptanId": "940GZZLUBMY", "zone": "2", "modes": "T"}], "Canning Town": [{"naptanId": "940GZZLUCGT", "zone": "2/3", "modes": "T"}, {"naptanId": "940GZZDLCGT", "zone": "2/3", "modes": "D"}], "Canons Park": [{"naptanId": "940GZZLUCPK", "zone": "5", "modes": "T"}], "Canada Water": [{"naptanId": "940GZZLUCWR", "zone": "2", "modes": "T"}, {"naptanId": "910GCNDAW", "zone": "2", "modes": "ON"}], "Canary Wharf": [{"naptanId": "940GZZLUCYF", "zone": "2", "modes": "T"}, {"naptanId": "940GZZDLCAN", "zone": "2", "modes": "D"}, {"naptanId": "910GCANWHRF", "zone": "2", "modes": "EN"}], "Dollis Hill": [{"naptanId": "940GZZLUDOH", "zone": "3", "modes": "T"}], "Finchley Road": [{"naptanId": "940GZZLUFYR", "zone": "2", "modes": "T"}], "Green Park": [{"naptanId": "940GZZLUGPK", "zone": "1", "modes": "T"}], "Kilburn": [{"naptanId": "940GZZLUKBN", "zone": "2", "modes": "T"}], "Kingsbury": [{"naptanId": "940GZZLUKBY", "zone": "4", "modes": "T"}], "London Bridge": [{"naptanId": "940GZZLULNB", "zone": "1", "modes": "T"}], "Neasden": [{"naptanId": "940GZZLUNDN", "zone": "3", "modes": "T"}], "North Greenwich": [{"naptanId": "940GZZLUNGW", "zone": "2/3", "modes": "T"}], "Queensbury": [{"naptanId": "940GZZLUQBY", "zone": "4", "modes": "T"}], "St. John's Wood": [{"naptanId": "940GZZLUSJW", "zone": "2", "modes": "T"}], "Stanmore": [{"naptanId": "940GZZLUSTM", "zone": "5", "modes": "T"}], "Swiss Cottage": [{"naptanId": "940GZZLUSWC", "zone": "2", "modes": "T"}], "Southwark": [{"naptanId": "940GZZLUSWK", "zone": "1", "modes": "T"}], "West Hampstead": [{"naptanId": "940GZZLUWHP", "zone": "2", "modes": "T"}, {"naptanId": "910GWHMDSTD", "zone": "2", "modes": "O"}], "Willesden Green": [{"naptanId": "940GZZLUWIG", "zone": "2/3", "modes": "T"}], "Wembley Park": [{"naptanId": "940GZZLUWYP", "zone": "4", "modes": "T"}], "Amersham": [{"naptanId": "940GZZLUAMS", "zone": "9", "modes": "T"}], "Chalfont & Latimer": [{"naptanId": "940GZZLUCAL", "zone": "8", "modes": "T"}], "Chesham": [{"naptanId": "940GZZLUCSM", "zone": "9", "modes": "T"}], "Croxley": [{"naptanId": "940GZZLUCXY", "zone": "7", "modes": "T"}], "Chorleywood": [{"naptanId": "940GZZLUCYD", "zone": "7", "modes": "T"}], "Eastcote": [{"naptanId": "940GZZLUEAE", "zone": "5", "modes": "T"}], "Hillingdon": [{"naptanId": "940GZZLUHGD", "zone": "6", "modes": "T"}], "Harrow-on-the-Hill": [{"naptanId": "940GZZLUHOH", "zone": "5", "modes": "T"}, {"naptanId": "910GHAROOTH", "zone": "5", "modes": "N"}], "Ickenham": [{"naptanId": "940GZZLUICK", "zone": "6", "modes": "T"}], "Moor Park": [{"naptanId": "940GZZLUMPK", "zone": "6/7", "modes": "T"}], "North Harrow": [{"naptanId": "940GZZLUNHA", "zone": "5", "modes": "T"}], "Northwick Park": [{"naptanId": "940GZZLUNKP", "zone": "4", "modes": "T"}], "Northwood": [{"naptanId": "940GZZLUNOW", "zone": "6", "modes": "T"}], "Northwood Hills": [{"naptanId": "940GZZLUNWH", "zone": "6", "modes": "T"}], "Pinner": [{"naptanId": "940GZZLUPNR", "zone": "5", "modes": "T"}], "Preston Road": [{"naptanId": "940GZZLUPRD", "zone": "4", "modes": "T"}], "Rickmansworth": [{"naptanId": "940GZZLURKW", "zone": "7", "modes": "T"}], "Ruislip Manor": [{"naptanId": "940GZZLURSM", "zone": "6", "modes": "T"}], "Ruislip": [{"naptanId": "940GZZLURSP", "zone": "6", "modes": "T"}], "Rayners Lane": [{"naptanId": "940GZZLURYL", "zone": "5", "modes": "T"}], "Uxbridge": [{"naptanId": "940GZZLUUXB", "zone": "6", "modes": "T"}], "Watford": [{"naptanId": "940GZZLUWAF", "zone": "7", "modes": "T"}], "West Harrow": [{"naptanId": "940GZZLUWHW", "zone": "5", "modes": "T"}], "Battersea Power": [{"naptanId": "940GZZBPSUST", "zone": "1", "modes": "T"}], "Archway": [{"naptanId": "940GZZLUACY", "zone": "2/3", "modes": "T"}], "Angel": [{"naptanId": "940GZZLUAGL", "zone": "1", "modes": "T"}], "Balham": [{"naptanId": "940GZZLUBLM", "zone": "3", "modes": "T"}, {"naptanId": "910GBALHAM", "zone": "3", "modes": "N"}], "Borough": [{"naptanId": "940GZZLUBOR", "zone": "1", "modes": "T"}], "Burnt Oak": [{"naptanId": "940GZZLUBTK", "zone": "4", "modes": "T"}], "Brent Cross": [{"naptanId": "940GZZLUBTX", "zone": "3", "modes": "T"}], "Belsize Park": [{"naptanId": "940GZZLUBZP", "zone": "2", "modes": "T"}], "Chalk Farm": [{"naptanId": "940GZZLUCFM", "zone": "2", "modes": "T"}], "Colindale": [{"naptanId": "940GZZLUCND", "zone": "4", "modes": "T"}], "Clapham Common": [{"naptanId": "940GZZLUCPC", "zone": "2", "modes": "T"}], "Clapham North": [{"naptanId": "940GZZLUCPN", "zone": "2", "modes": "T"}], "Clapham South": [{"naptanId": "940GZZLUCPS", "zone": "2/3", "modes": "T"}], "Colliers Wood": [{"naptanId": "940GZZLUCSD", "zone": "3", "modes": "T"}], "Camden Town": [{"naptanId": "940GZZLUCTN", "zone": "2", "modes": "T"}], "East Finchley": [{"naptanId": "940GZZLUEFY", "zone": "3", "modes": "T"}], "Edgware": [{"naptanId": "940GZZLUEGW", "zone": "5", "modes": "T"}], "Euston": [{"naptanId": "940GZZLUEUS", "zone": "1", "modes": "T"}, {"naptanId": "910GEUSTON", "zone": "1", "modes": "O"}], "Finchley Central": [{"naptanId": "940GZZLUFYC", "zone": "4", "modes": "T"}], "Goodge Street": [{"naptanId": "940GZZLUGDG", "zone": "1", "modes": "T"}], "Golders Green": [{"naptanId": "940GZZLUGGN", "zone": "3", "modes": "T"}], "High Barnet": [{"naptanId": "940GZZLUHBT", "zone": "5", "modes": "T"}], "Hendon Central": [{"naptanId": "940GZZLUHCL", "zone": "3/4", "modes": "T"}], "Highgate": [{"naptanId": "940GZZLUHGT", "zone": "3", "modes": "T"}], "Hampstead": [{"naptanId": "940GZZLUHTD", "zone": "2/3", "modes": "T"}], "Kennington": [{"naptanId": "940GZZLUKNG", "zone": "1/2", "modes": "T"}], "Kentish Town": [{"naptanId": "940GZZLUKSH", "zone": "2", "modes": "T"}, {"naptanId": "910GKNTSHTN", "zone": "2", "modes": "N"}], "Leicester Square": [{"naptanId": "940GZZLULSQ", "zone": "1", "modes": "T"}], "Morden": [{"naptanId": "940GZZLUMDN", "zone": "4", "modes": "T"}], "Mill Hill East": [{"naptanId": "940GZZLUMHL", "zone": "4", "modes": "T"}], "Mornington Crescent": [{"naptanId": "940GZZLUMTC", "zone": "2", "modes": "T"}], "Old Street": [{"naptanId": "940GZZLUODS", "zone": "1", "modes": "T"}, {"naptanId": "910GOLDST", "zone": "1", "modes": "N"}], "Oval": [{"naptanId": "940GZZLUOVL", "zone": "2", "modes": "T"}], "Stockwell": [{"naptanId": "940GZZLUSKW", "zone": "2", "modes": "T"}], "South Wimbledon": [{"naptanId": "940GZZLUSWN", "zone": "3/4", "modes": "T"}], "Totteridge & Whetstone": [{"naptanId": "940GZZLUTAW", "zone": "4", "modes": "T"}], "Tooting Bec": [{"naptanId": "940GZZLUTBC", "zone": "3", "modes": "T"}], "Tooting Broadway": [{"naptanId": "940GZZLUTBY", "zone": "3", "modes": "T"}], "Tufnell Park": [{"naptanId": "940GZZLUTFP", "zone": "2", "modes": "T"}], "West Finchley": [{"naptanId": "940GZZLUWFN", "zone": "4", "modes": "T"}], "Woodside Park": [{"naptanId": "940GZZLUWOP", "zone": "4", "modes": "T"}], "Warren Street": [{"naptanId": "940GZZLUWRR", "zone": "1", "modes": "T"}], "Nine Elms": [{"naptanId": "940GZZNEUGST", "zone": "1", "modes": "T"}], "Alperton": [{"naptanId": "940GZZLUALP", "zone": "4", "modes": "T"}], "Arnos Grove": [{"naptanId": "940GZZLUASG", "zone": "4", "modes": "T"}], "Arsenal": [{"naptanId": "940GZZLUASL", "zone": "2", "modes": "T"}], "Bounds Green": [{"naptanId": "940GZZLUBDS", "zone": "3/4", "modes": "T"}], "Boston Manor": [{"naptanId": "940GZZLUBOS", "zone": "4", "modes": "T"}], "Caledonian Road": [{"naptanId": "940GZZLUCAR", "zone": "2", "modes": "T"}], "Covent Garden": [{"naptanId": "940GZZLUCGN", "zone": "1", "modes": "T"}], "Cockfosters": [{"naptanId": "940GZZLUCKS", "zone": "5", "modes": "T"}], "Finsbury Park": [{"naptanId": "940GZZLUFPK", "zone": "2", "modes": "T"}, {"naptanId": "910GFNPK", "zone": "2", "modes": "N"}], "Hatton Cross": [{"naptanId": "940GZZLUHNX", "zone": "5/6", "modes": "T"}], "Hyde Park Corner": [{"naptanId": "940GZZLUHPC", "zone": "1", "modes": "T"}], "Heathrow Terminal 4": [{"naptanId": "940GZZLUHR4", "zone": "6", "modes": "T"}], "Heathrow Terminal 5": [{"naptanId": "940GZZLUHR5", "zone": "6", "modes": "T"}], "Heathrow Terminals 2 & 3": [{"naptanId": "940GZZLUHRC", "zone": "6", "modes": "T"}], "Hounslow Central": [{"naptanId": "940GZZLUHWC", "zone": "4", "modes": "T"}], "Hounslow East": [{"naptanId": "940GZZLUHWE", "zone": "4", "modes": "T"}], "Hounslow West": [{"naptanId": "940GZZLUHWT", "zone": "5", "modes": "T"}], "Holloway Road": [{"naptanId": "940GZZLUHWY", "zone": "2", "modes": "T"}], "Knightsbridge": [{"naptanId": "940GZZLUKNB", "zone": "1", "modes": "T"}], "Manor House": [{"naptanId": "940GZZLUMRH", "zone": "2/3", "modes": "T"}], "North Ealing": [{"naptanId": "940GZZLUNEN", "zone": "3", "modes": "T"}], "Northfields": [{"naptanId": "940GZZLUNFD", "zone": "3", "modes": "T"}], "Oakwood": [{"naptanId": "940GZZLUOAK", "zone": "5", "modes": "T"}], "Osterley": [{"naptanId": "940GZZLUOSY", "zone": "4", "modes": "T"}], "Park Royal": [{"naptanId": "940GZZLUPKR", "zone": "3", "modes": "T"}], "Russell Square": [{"naptanId": "940GZZLURSQ", "zone": "1", "modes": "T"}], "South Ealing": [{"naptanId": "940GZZLUSEA", "zone": "3", "modes": "T"}], "Southgate": [{"naptanId": "940GZZLUSGT", "zone": "4", "modes": "T"}], "South Harrow": [{"naptanId": "940GZZLUSHH", "zone": "5", "modes": "T"}], "Sudbury Hill": [{"naptanId": "940GZZLUSUH", "zone": "4", "modes": "T"}], "Sudbury Town": [{"naptanId": "940GZZLUSUT", "zone": "4", "modes": "T"}], "Turnpike Lane": [{"naptanId": "940GZZLUTPN", "zone": "3", "modes": "T"}], "Wood Green": [{"naptanId": "940GZZLUWOG", "zone": "3", "modes": "T"}], "Blackhorse Road": [{"naptanId": "940GZZLUBLR", "zone": "3", "modes": "T"}, {"naptanId": "910GBLCHSRD", "zone": "3", "modes": "ON"}], "Brixton": [{"naptanId": "940GZZLUBXN", "zone": "2", "modes": "T"}, {"naptanId": "910GBRIXTON", "zone": "2", "modes": "N"}], "Highbury & Islington": [{"naptanId": "940GZZLUHAI", "zone": "2", "modes": "T"}, {"naptanId": "910GHGHI", "zone": "2", "modes": "ON"}], "Pimlico": [{"naptanId": "940GZZLUPCO", "zone": "1", "modes": "T"}], "Seven Sisters": [{"naptanId": "940GZZLUSVS", "zone": "3", "modes": "T"}, {"naptanId": "910GSEVNSIS", "zone": "3", "modes": "ON"}], "Tottenham Hale": [{"naptanId": "940GZZLUTMH", "zone": "3", "modes": "T"}, {"naptanId": "910GTTNHMHL", "zone": "3", "modes": "N"}], "Vauxhall": [{"naptanId": "940GZZLUVXL", "zone": "1/2", "modes": "T"}], "Walthamstow Central": [{"naptanId": "940GZZLUWWL", "zone": "3", "modes": "T"}, {"naptanId": "910GWLTWCEN", "zone": "3", "modes": "ON"}], "Abbey Road": [{"naptanId": "940GZZDLABR", "zone": "2/3", "modes": "D"}], "All Saints": [{"naptanId": "940GZZDLALL", "zone": "2", "modes": "D"}], "Beckton": [{"naptanId": "940GZZDLBEC", "zone": "3", "modes": "D"}], "Blackwall": [{"naptanId": "940GZZDLBLA", "zone": "2", "modes": "D"}], "Bow Church": [{"naptanId": "940GZZDLBOW", "zone": "2", "modes": "D"}], "Beckton Park": [{"naptanId": "940GZZDLBPK", "zone": "3", "modes": "D"}], "Crossharbour": [{"naptanId": "940GZZDLCLA", "zone": "2", "modes": "D"}], "Custom House (for ExCel)": [{"naptanId": "940GZZDLCUS", "zone": "3", "modes": "D"}], "Cutty Sark (for Maritime Greenwich)": [{"naptanId": "940GZZDLCUT", "zone": "2/3", "modes": "D"}], "Cyprus": [{"naptanId": "940GZZDLCYP", "zone": "3", "modes": "D"}], "Deptford Bridge": [{"naptanId": "940GZZDLDEP", "zone": "2/3", "modes": "D"}], "Devons Road": [{"naptanId": "940GZZDLDEV", "zone": "2", "modes": "D"}], "East India": [{"naptanId": "940GZZDLEIN", "zone": "2/3", "modes": "D"}], "Elverson Road": [{"naptanId": "940GZZDLELV", "zone": "2/3", "modes": "D"}], "Gallions Reach": [{"naptanId": "940GZZDLGAL", "zone": "3", "modes": "D"}], "Greenwich": [{"naptanId": "940GZZDLGRE", "zone": "2/3", "modes": "D"}], "Heron Quays": [{"naptanId": "940GZZDLHEQ", "zone": "2", "modes": "D"}], "Island Gardens": [{"naptanId": "940GZZDLISL", "zone": "2", "modes": "D"}], "King George V": [{"naptanId": "940GZZDLKGV", "zone": "3", "modes": "D"}], "London City Airport": [{"naptanId": "940GZZDLLCA", "zone": "3", "modes": "D"}], "Langdon Park": [{"naptanId": "940GZZDLLDP", "zone": "2", "modes": "D"}], "Lewisham": [{"naptanId": "940GZZDLLEW", "zone": "2/3", "modes": "D"}, {"naptanId": "910GLEWISHM", "zone": "2/3", "modes": "N"}], "Limehouse": [{"naptanId": "940GZZDLLIM", "zone": "2", "modes": "D"}, {"naptanId": "910GLIMHSE", "zone": "2", "modes": "N"}], "Mudchute": [{"naptanId": "940GZZDLMUD", "zone": "2", "modes": "D"}], "Pontoon Dock": [{"naptanId": "940GZZDLPDK", "zone": "3", "modes": "D"}], "Poplar": [{"naptanId": "940GZZDLPOP", "zone": "2", "modes": "D"}], "Prince Regent": [{"naptanId": "940GZZDLPRE", "zone": "3", "modes": "D"}], "Pudding Mill Lane": [{"naptanId": "940GZZDLPUD", "zone": "2/3", "modes": "D"}], "Royal Albert": [{"naptanId": "940GZZDLRAL", "zone": "3", "modes": "D"}], "Royal Victoria": [{"naptanId": "940GZZDLRVC", "zone": "3", "modes": "D"}], "Shadwell": [{"naptanId": "940GZZDLSHA", "zone": "2", "modes": "D"}, {"naptanId": "910GSHADWEL", "zone": "2", "modes": "ON"}], "Stratford High Street": [{"naptanId": "940GZZDLSHS", "zone": "2/3", "modes": "D"}], "Stratford International": [{"naptanId": "940GZZDLSIT", "zone": "2/3", "modes": "D"}, {"naptanId": "910GSTFODOM", "zone": "2/3", "modes": "N"}], "South Quay": [{"naptanId": "940GZZDLSOQ", "zone": "2", "modes": "D"}], "Star Lane": [{"naptanId": "940GZZDLSTL", "zone": "2/3", "modes": "D"}], "Tower Gateway": [{"naptanId": "940GZZDLTWG", "zone": "1", "modes": "D"}], "Westferry": [{"naptanId": "940GZZDLWFE", "zone": "2", "modes": "D"}], "West India Quay": [{"naptanId": "940GZZDLWIQ", "zone": "2", "modes": "D"}], "Woolwich Arsenal": [{"naptanId": "940GZZDLWLA", "zone": "4", "modes": "D"}, {"naptanId": "910GWOLWCHA", "zone": "4", "modes": "N"}], "West Silvertown": [{"naptanId": "940GZZDLWSV", "zone": "3", "modes": "D"}], "Emerson Park": [{"naptanId": "910GEMRSPKH", "zone": "6", "modes": "ON"}], "Romford": [{"naptanId": "910GROMFORD", "zone": "6", "modes": "OEN"}], "Bushey": [{"naptanId": "910GBUSHYDC", "zone": "8", "modes": "O"}], "Carpenders Park": [{"naptanId": "910GCRPNDPK", "zone": "7", "modes": "O"}], "Headstone Lane": [{"naptanId": "910GHEDSTNL", "zone": "5", "modes": "ON"}], "Hatch End": [{"naptanId": "910GHTCHEND", "zone": "6", "modes": "ON"}], "Kilburn High Road": [{"naptanId": "910GKLBRNHR", "zone": "2", "modes": "ON"}], "Queens Park": [{"naptanId": "910GQPRK", "zone": "2", "modes": "O"}], "South Hampstead": [{"naptanId": "910GSHMPSTD", "zone": "2", "modes": "ON"}], "Watford High Street": [{"naptanId": "910GWATFDHS", "zone": "8", "modes": "O"}], "Watford Junction": [{"naptanId": "910GWATFJDC", "zone": "C", "modes": "O"}], "Acton Central": [{"naptanId": "910GACTNCTL", "zone": "3", "modes": "ON"}], "Brondesbury": [{"naptanId": "910GBRBY", "zone": "2", "modes": "ON"}], "Brondesbury Park": [{"naptanId": "910GBRBYPK", "zone": "2", "modes": "ON"}], "Caledonian Road & Barnsbury": [{"naptanId": "910GCLDNNRB", "zone": "2", "modes": "ON"}], "Clapham Junction": [{"naptanId": "910GCLPHMJ1", "zone": "C", "modes": "O"}, {"naptanId": "910GCLPHMJC", "zone": "2", "modes": "ON"}], "Camden Road": [{"naptanId": "910GCMDNRD", "zone": "2", "modes": "ON"}], "Canonbury": [{"naptanId": "910GCNNB", "zone": "2", "modes": "ON"}], "Imperial Wharf": [{"naptanId": "910GCSEAH", "zone": "2", "modes": "ON"}], "Dalston Kingsland": [{"naptanId": "910GDALSKLD", "zone": "2", "modes": "ON"}], "Finchley Road & Frognal": [{"naptanId": "910GFNCHLYR", "zone": "2", "modes": "ON"}], "Gospel Oak": [{"naptanId": "910GGOSPLOK", "zone": "2", "modes": "ON"}], "Hackney Central": [{"naptanId": "910GHACKNYC", "zone": "2", "modes": "ON"}], "Hackney Wick": [{"naptanId": "910GHACKNYW", "zone": "2", "modes": "ON"}], "Hampstead Heath": [{"naptanId": "910GHMPSTDH", "zone": "2", "modes": "ON"}], "Homerton": [{"naptanId": "910GHOMRTON", "zone": "2", "modes": "ON"}], "Kensal Rise": [{"naptanId": "910GKENR", "zone": "2", "modes": "ON"}], "Kentish Town West": [{"naptanId": "910GKNTSHTW", "zone": "2", "modes": "ON"}], "South Acton": [{"naptanId": "910GSACTON", "zone": "3", "modes": "ON"}], "Shepherds Bush": [{"naptanId": "910GSHPDSB", "zone": "2", "modes": "O"}], "Barking Riverside": [{"naptanId": "910GBARKRIV", "zone": "4", "modes": "ON"}], "Crouch Hill": [{"naptanId": "910GCROUCHH", "zone": "3", "modes": "ON"}], "Harringay Green Lanes": [{"naptanId": "910GHRGYGL", "zone": "3", "modes": "ON"}], "Leyton Midland Road": [{"naptanId": "910GLEYTNMR", "zone": "3", "modes": "ON"}], "Leytonstone High Road": [{"naptanId": "910GLYTNSHR", "zone": "3", "modes": "ON"}], "South Tottenham": [{"naptanId": "910GSTOTNHM", "zone": "3", "modes": "ON"}], "Upper Holloway": [{"naptanId": "910GUPRHLWY", "zone": "2", "modes": "ON"}], "Woodgrange Park": [{"naptanId": "910GWDGRNPK", "zone": "3/4", "modes": "ON"}], "Walthamstow Queens Road": [{"naptanId": "910GWLTHQRD", "zone": "3", "modes": "ON"}], "Wanstead Park": [{"naptanId": "910GWNSTDPK", "zone": "3", "modes": "ON"}], "Bush Hill Park": [{"naptanId": "910GBHILLPK", "zone": "5", "modes": "ON"}], "Bruce Grove": [{"naptanId": "910GBRUCGRV", "zone": "3", "modes": "ON"}], "Cambridge Heath": [{"naptanId": "910GCAMHTH", "zone": "2", "modes": "ON"}], "Cheshunt": [{"naptanId": "910GCHESHNT", "zone": "8", "modes": "O"}], "Chingford": [{"naptanId": "910GCHINGFD", "zone": "5", "modes": "ON"}], "Clapton": [{"naptanId": "910GCLAPTON", "zone": "2/3", "modes": "ON"}], "Edmonton Green": [{"naptanId": "910GEDMNGRN", "zone": "4", "modes": "ON"}], "Enfield Town": [{"naptanId": "910GENFLDTN", "zone": "5", "modes": "ON"}], "Hackney Downs": [{"naptanId": "910GHAKNYNM", "zone": "2", "modes": "ON"}], "Highams Park": [{"naptanId": "910GHGHMSPK", "zone": "4", "modes": "ON"}], "Fields": [{"naptanId": "910GLONFLDS", "zone": "2", "modes": "ON"}], "Rectory Road": [{"naptanId": "910GRCTRYRD", "zone": "2", "modes": "ON"}], "Southbury": [{"naptanId": "910GSBURY", "zone": "5", "modes": "ON"}], "Silver Street": [{"naptanId": "910GSIVRST", "zone": "4", "modes": "ON"}], "St James Street": [{"naptanId": "910GSTJMSST", "zone": "3", "modes": "ON"}], "Stoke Newington": [{"naptanId": "910GSTKNWNG", "zone": "2", "modes": "ON"}], "Stamford Hill": [{"naptanId": "910GSTMFDHL", "zone": "3", "modes": "ON"}], "Theobalds Grove": [{"naptanId": "910GTHBLDSG", "zone": "7", "modes": "O"}], "Turkey Street": [{"naptanId": "910GTURKYST", "zone": "6", "modes": "ON"}], "Wood Street": [{"naptanId": "910GWDST", "zone": "4", "modes": "ON"}], "White Hart Lane": [{"naptanId": "910GWHHRTLA", "zone": "3", "modes": "ON"}], "Anerley": [{"naptanId": "910GANERLEY", "zone": "4", "modes": "ON"}], "Brockley": [{"naptanId": "910GBROCKLY", "zone": "2", "modes": "ON"}], "Clapham High Street": [{"naptanId": "910GCLPHHS", "zone": "2", "modes": "ON"}], "Crystal Palace": [{"naptanId": "910GCRYSTLP", "zone": "3/4", "modes": "ON"}], "Dalston Junction": [{"naptanId": "910GDALS", "zone": "2", "modes": "ON"}], "Denmark Hill": [{"naptanId": "910GDENMRKH", "zone": "2", "modes": "ON"}], "Forest Hill": [{"naptanId": "910GFORESTH", "zone": "3", "modes": "ON"}], "Haggerston": [{"naptanId": "910GHAGGERS", "zone": "2", "modes": "ON"}], "Honor Oak Park": [{"naptanId": "910GHONROPK", "zone": "3", "modes": "ON"}], "Hoxton": [{"naptanId": "910GHOXTON", "zone": "1/2", "modes": "ON"}], "New Cross Gate": [{"naptanId": "910GNEWXGTE", "zone": "2", "modes": "ON"}], "Norwood Junction": [{"naptanId": "910GNORWDJ", "zone": "4", "modes": "ON"}], "New Cross ELL": [{"naptanId": "910GNWCRELL", "zone": "2", "modes": "O"}], "Queens Road Peckham": [{"naptanId": "910GPCKHMQD", "zone": "2", "modes": "ON"}], "Peckham Rye": [{"naptanId": "910GPCKHMRY", "zone": "2", "modes": "ON"}], "Penge West": [{"naptanId": "910GPENEW", "zone": "4", "modes": "ON"}], "Rotherhithe": [{"naptanId": "910GRTHERHI", "zone": "2", "modes": "ON"}], "Shoreditch High Street": [{"naptanId": "910GSHRDHST", "zone": "1", "modes": "ON"}], "Surrey Quays": [{"naptanId": "910GSURREYQ", "zone": "2", "modes": "ON"}], "Sydenham": [{"naptanId": "910GSYDENHM", "zone": "3", "modes": "ON"}], "Wapping": [{"naptanId": "910GWAPPING", "zone": "2", "modes": "ON"}], "West Croydon": [{"naptanId": "910GWCROYDN", "zone": "5", "modes": "ON"}], "Wandsworth Road": [{"naptanId": "910GWNDSWRD", "zone": "2", "modes": "ON"}], "Abbey Wood": [{"naptanId": "910GABWDXR", "zone": "4", "modes": "E"}, {"naptanId": "910GABWD", "zone": "4", "modes": "N"}], "Acton Main Line": [{"naptanId": "910GACTONML", "zone": "3", "modes": "EN"}], "Burnham (Berks)": [{"naptanId": "910GBNHAM", "zone": "C", "modes": "E"}], "Brentwood": [{"naptanId": "910GBRTWOOD", "zone": "9", "modes": "E"}], "Chadwell Heath": [{"naptanId": "910GCHDWLHT", "zone": "5", "modes": "EN"}], "Custom House": [{"naptanId": "910GCUSTMHS", "zone": "3", "modes": "E"}], "Forest Gate": [{"naptanId": "910GFRSTGT", "zone": "3", "modes": "EN"}], "Gidea Park": [{"naptanId": "910GGIDEAPK", "zone": "6", "modes": "EN"}], "Goodmayes": [{"naptanId": "910GGODMAYS", "zone": "4", "modes": "EN"}], "Hanwell": [{"naptanId": "910GHANWELL", "zone": "4", "modes": "EN"}], "Hayes & Harlington": [{"naptanId": "910GHAYESAH", "zone": "5", "modes": "EN"}], "Harold Wood": [{"naptanId": "910GHRLDWOD", "zone": "6", "modes": "EN"}], "Heathrow Terminals 2 & 3 Rail": [{"naptanId": "910GHTRWAPT", "zone": "6", "modes": "EN"}], "Heathrow Terminal 4 Rail": [{"naptanId": "910GHTRWTM4", "zone": "6", "modes": "EN"}], "Heathrow Terminal 5 Rail": [{"naptanId": "910GHTRWTM5", "zone": "6", "modes": "EN"}], "Ilford": [{"naptanId": "910GILFORD", "zone": "4", "modes": "EN"}], "Iver": [{"naptanId": "910GIVER", "zone": "C", "modes": "E"}], "Langley (Berks)": [{"naptanId": "910GLANGLEY", "zone": "C", "modes": "E"}], "Manor Park": [{"naptanId": "910GMANRPK", "zone": "3/4", "modes": "EN"}], "Maidenhead": [{"naptanId": "910GMDNHEAD", "zone": "C", "modes": "E"}], "Maryland": [{"naptanId": "910GMRYLAND", "zone": "3", "modes": "EN"}], "Reading": [{"naptanId": "910GRDNGSTN", "zone": "C", "modes": "E"}], "Shenfield": [{"naptanId": "910GSHENFLD", "zone": "C", "modes": "E"}], "Slough": [{"naptanId": "910GSLOUGH", "zone": "C", "modes": "E"}], "Southall": [{"naptanId": "910GSTHALL", "zone": "4", "modes": "EN"}], "Seven Kings": [{"naptanId": "910GSVNKNGS", "zone": "4", "modes": "EN"}], "Taplow": [{"naptanId": "910GTAPLOW", "zone": "C", "modes": "E"}], "Twyford": [{"naptanId": "910GTWYFORD", "zone": "C", "modes": "E"}], "West Drayton": [{"naptanId": "910GWDRYTON", "zone": "6", "modes": "EN"}], "West Ealing": [{"naptanId": "910GWEALING", "zone": "3", "modes": "EN"}], "Woolwich": [{"naptanId": "910GWOLWXR", "zone": "4", "modes": "EN"}], "Albany Park": [{"naptanId": "910GALBNYPK", "zone": "5", "modes": "N"}], "Alexandra Palace": [{"naptanId": "910GALEXNDP", "zone": "3", "modes": "N"}], "Barnes": [{"naptanId": "910GBARNES", "zone": "3", "modes": "N"}], "Battersea Park": [{"naptanId": "910GBATRSPK", "zone": "2", "modes": "N"}], "Beckenham Hill": [{"naptanId": "910GBCKNHMH", "zone": "4", "modes": "N"}], "Beckenham Junction": [{"naptanId": "910GBCKNHMJ", "zone": "4", "modes": "N"}], "Belmont": [{"naptanId": "910GBELM", "zone": "5", "modes": "N"}], "Bellingham": [{"naptanId": "910GBELNGHM", "zone": "3", "modes": "N"}], "Belvedere": [{"naptanId": "910GBELVEDR", "zone": "5", "modes": "N"}], "Bexley": [{"naptanId": "910GBEXLEY", "zone": "6", "modes": "N"}], "Bickley": [{"naptanId": "910GBICKLEY", "zone": "5", "modes": "N"}], "Birkbeck": [{"naptanId": "910GBIRKBCK", "zone": "4", "modes": "N"}], "London Blackfriars": [{"naptanId": "910GBLFR", "zone": "C", "modes": "N"}], "Blackheath": [{"naptanId": "910GBLKHTH", "zone": "3", "modes": "N"}], "Barnes Bridge": [{"naptanId": "910GBNSBDGE", "zone": "3", "modes": "N"}], "Brentford": [{"naptanId": "910GBNTFORD", "zone": "4", "modes": "N"}], "Bowes Park": [{"naptanId": "910GBOWESPK", "zone": "3/4", "modes": "N"}], "Brent Cross West": [{"naptanId": "910GBRENTX", "zone": "3", "modes": "N"}], "Brimsdown": [{"naptanId": "910GBRIMSDN", "zone": "5", "modes": "N"}], "Berrylands": [{"naptanId": "910GBRLANDS", "zone": "5", "modes": "N"}], "Barnehurst": [{"naptanId": "910GBRNHRST", "zone": "6", "modes": "N"}], "Bromley North": [{"naptanId": "910GBROMLYN", "zone": "4", "modes": "N"}], "Bromley South": [{"naptanId": "910GBROMLYS", "zone": "5", "modes": "N"}], "Bexleyheath": [{"naptanId": "910GBXLYHTH", "zone": "5", "modes": "N"}], "London Cannon Street": [{"naptanId": "910GCANONST", "zone": "C", "modes": "N"}], "Catford Bridge": [{"naptanId": "910GCATFBDG", "zone": "3", "modes": "N"}], "Catford": [{"naptanId": "910GCATFORD", "zone": "3", "modes": "N"}], "Castle Bar Park": [{"naptanId": "910GCBARPAR", "zone": "4", "modes": "N"}], "Crofton Park": [{"naptanId": "910GCFPK", "zone": "3", "modes": "N"}], "Cheam": [{"naptanId": "910GCHEAM", "zone": "5", "modes": "N"}], "Chiswick": [{"naptanId": "910GCHISWCK", "zone": "3", "modes": "N"}], "Chelsfield": [{"naptanId": "910GCHLSFLD", "zone": "6", "modes": "N"}], "Chislehurst": [{"naptanId": "910GCHSLHRS", "zone": "5", "modes": "N"}], "Chessington North": [{"naptanId": "910GCHSSN", "zone": "6", "modes": "N"}], "Chessington South": [{"naptanId": "910GCHSSS", "zone": "6", "modes": "N"}], "Clock House": [{"naptanId": "910GCLOCKHS", "zone": "4", "modes": "N"}], "Coulsdon South": [{"naptanId": "910GCOLSDNS", "zone": "6", "modes": "N"}], "Coulsdon Town": [{"naptanId": "910GCOLSTWN", "zone": "6", "modes": "N"}], "Crayford": [{"naptanId": "910GCRFD", "zone": "6", "modes": "N"}], "Crews Hill": [{"naptanId": "910GCRHL", "zone": "6", "modes": "N"}], "Cricklewood": [{"naptanId": "910GCRKLWD", "zone": "3", "modes": "N"}], "Charlton": [{"naptanId": "910GCRLN", "zone": "3", "modes": "N"}], "Carshalton Beeches": [{"naptanId": "910GCRSHLTB", "zone": "5", "modes": "N"}], "Carshalton": [{"naptanId": "910GCRSHLTN", "zone": "5", "modes": "N"}], "London City Thameslink": [{"naptanId": "910GCTMSLNK", "zone": "1", "modes": "N"}], "Deptford": [{"naptanId": "910GDEPTFD", "zone": "2", "modes": "N"}], "Dagenham Dock": [{"naptanId": "910GDGNHMDC", "zone": "5", "modes": "N"}], "Drayton Green": [{"naptanId": "910GDRAYGRN", "zone": "C", "modes": "N"}], "Drayton Park": [{"naptanId": "910GDRYP", "zone": "C", "modes": "N"}], "East Croydon": [{"naptanId": "910GECROYDN", "zone": "C", "modes": "N"}], "Eden Park": [{"naptanId": "910GEDPK", "zone": "C", "modes": "N"}], "East Dulwich": [{"naptanId": "910GEDULWCH", "zone": "C", "modes": "N"}], "Elmstead Woods": [{"naptanId": "910GELMW", "zone": "C", "modes": "N"}], "Eltham": [{"naptanId": "910GELTHAM", "zone": "C", "modes": "N"}], "Enfield Chase": [{"naptanId": "910GENFC", "zone": "C", "modes": "N"}], "Enfield Lock": [{"naptanId": "910GENFLDLK", "zone": "C", "modes": "N"}], "Erith": [{"naptanId": "910GERITH", "zone": "C", "modes": "N"}], "Earlsfield": [{"naptanId": "910GERLFLD", "zone": "C", "modes": "N"}], "Essex Road": [{"naptanId": "910GESSEXRD", "zone": "C", "modes": "N"}], "Mitcham Eastfields": [{"naptanId": "910GESTFLDS", "zone": "C", "modes": "N"}], "London Euston": [{"naptanId": "910GEUSTON", "zone": "C", "modes": "N"}], "Falconwood": [{"naptanId": "910GFALCNWD", "zone": "C", "modes": "N"}], "Feltham": [{"naptanId": "910GFELTHAM", "zone": "C", "modes": "N"}], "London Fenchurch Street": [{"naptanId": "910GFENCHRS", "zone": "C", "modes": "N"}], "Fulwell": [{"naptanId": "910GFULWELL", "zone": "C", "modes": "N"}], "Gipsy Hill": [{"naptanId": "910GGIPSYH", "zone": "C", "modes": "N"}], "Gordon Hill": [{"naptanId": "910GGORDONH", "zone": "C", "modes": "N"}], "Grange Park": [{"naptanId": "910GGRPK", "zone": "C", "modes": "N"}], "Grove Park": [{"naptanId": "910GGRVPK", "zone": "C", "modes": "N"}], "Hadley Wood": [{"naptanId": "910GHADLYWD", "zone": "C", "modes": "N"}], "Hampton": [{"naptanId": "910GHAMPTON", "zone": "C", "modes": "N"}], "Hampton Wick": [{"naptanId": "910GHAMWICK", "zone": "C", "modes": "N"}], "Hayes (Kent)": [{"naptanId": "910GHAYS", "zone": "C", "modes": "N"}], "Hendon": [{"naptanId": "910GHDON", "zone": "C", "modes": "N"}], "Herne Hill": [{"naptanId": "910GHERNEH", "zone": "C", "modes": "N"}], "Hackbridge": [{"naptanId": "910GHKBG", "zone": "C", "modes": "N"}], "Hounslow": [{"naptanId": "910GHOUNSLW", "zone": "C", "modes": "N"}], "Harringay": [{"naptanId": "910GHRGY", "zone": "C", "modes": "N"}], "Hornsey": [{"naptanId": "910GHRNSY", "zone": "C", "modes": "N"}], "Hither Green": [{"naptanId": "910GHTHRGRN", "zone": "C", "modes": "N"}], "Haydons Road": [{"naptanId": "910GHYDNSRD", "zone": "C", "modes": "N"}], "Isleworth": [{"naptanId": "910GISLEWTH", "zone": "C", "modes": "N"}], "Kent House": [{"naptanId": "910GKENTHOS", "zone": "C", "modes": "N"}], "Kew Bridge": [{"naptanId": "910GKEWBDGE", "zone": "C", "modes": "N"}], "Kingston": [{"naptanId": "910GKGSTON", "zone": "C", "modes": "N"}], "Kidbrooke": [{"naptanId": "910GKIDBROK", "zone": "C", "modes": "N"}], "Knockholt": [{"naptanId": "910GKNCKHLT", "zone": "C", "modes": "N"}], "King's Cross": [{"naptanId": "910GKNGX", "zone": "C", "modes": "N"}], "Kenley": [{"naptanId": "910GKNLY", "zone": "C", "modes": "N"}], "Loughborough Junction": [{"naptanId": "910GLBGHJN", "zone": "C", "modes": "N"}], "Ladywell": [{"naptanId": "910GLDYW", "zone": "C", "modes": "N"}], "Lea Bridge": [{"naptanId": "910GLEABDGE", "zone": "C", "modes": "N"}], "Lee": [{"naptanId": "910GLEEE", "zone": "C", "modes": "N"}], "London London Bridge": [{"naptanId": "910GLNDNBDC", "zone": "C", "modes": "N"}], "Lower Sydenham": [{"naptanId": "910GLSYDNHM", "zone": "C", "modes": "N"}], "Malden Manor": [{"naptanId": "910GMALDENM", "zone": "C", "modes": "N"}], "London Marylebone": [{"naptanId": "910GMARYLBN", "zone": "C", "modes": "N"}], "Maze Hill": [{"naptanId": "910GMAZEH", "zone": "C", "modes": "N"}], "Mitcham Junction": [{"naptanId": "910GMITCHMJ", "zone": "C", "modes": "N"}], "Mill Hill Broadway": [{"naptanId": "910GMLHB", "zone": "C", "modes": "N"}], "Morden South": [{"naptanId": "910GMORDENS", "zone": "C", "modes": "N"}], "Mottingham": [{"naptanId": "910GMOTNGHM", "zone": "C", "modes": "N"}], "Motspur Park": [{"naptanId": "910GMOTSPRP", "zone": "C", "modes": "N"}], "London Moorgate": [{"naptanId": "910GMRGT", "zone": "C", "modes": "N"}], "Mortlake": [{"naptanId": "910GMRTLKE", "zone": "C", "modes": "N"}], "Meridian Water": [{"naptanId": "910GMWRWSTN", "zone": "C", "modes": "N"}], "New Barnet": [{"naptanId": "910GNBARNET", "zone": "C", "modes": "N"}], "New Beckenham": [{"naptanId": "910GNBCKNHM", "zone": "C", "modes": "N"}], "North Dulwich": [{"naptanId": "910GNDULWCH", "zone": "C", "modes": "N"}], "New Malden": [{"naptanId": "910GNEWMLDN", "zone": "C", "modes": "N"}], "New Southgate": [{"naptanId": "910GNEWSGAT", "zone": "C", "modes": "N"}], "Northumberland Park": [{"naptanId": "910GNMBRLPK", "zone": "C", "modes": "N"}], "Norbury": [{"naptanId": "910GNORBURY", "zone": "C", "modes": "N"}], "Norbiton": [{"naptanId": "910GNRBITON", "zone": "C", "modes": "N"}], "North Sheen": [{"naptanId": "910GNSHEEN", "zone": "C", "modes": "N"}], "Northolt Park": [{"naptanId": "910GNTHOLTP", "zone": "C", "modes": "N"}], "Nunhead": [{"naptanId": "910GNUNHEAD", "zone": "C", "modes": "N"}], "New Cross": [{"naptanId": "910GNWCRELL", "zone": "C", "modes": "N"}], "New Eltham": [{"naptanId": "910GNWELTHM", "zone": "C", "modes": "N"}], "Oakleigh Park": [{"naptanId": "910GOKLGHPK", "zone": "C", "modes": "N"}], "Orpington": [{"naptanId": "910GORPNGTN", "zone": "C", "modes": "N"}], "London Paddington": [{"naptanId": "910GPADTON", "zone": "C", "modes": "N"}], "Palmers Green": [{"naptanId": "910GPALMRSG", "zone": "C", "modes": "N"}], "Petts Wood": [{"naptanId": "910GPETSWD", "zone": "C", "modes": "N"}], "Plumstead": [{"naptanId": "910GPLMS", "zone": "C", "modes": "N"}], "Ponders End": [{"naptanId": "910GPNDRSEN", "zone": "C", "modes": "N"}], "Penge East": [{"naptanId": "910GPNGEE", "zone": "C", "modes": "N"}], "Purley": [{"naptanId": "910GPURLEY", "zone": "C", "modes": "N"}], "Purley Oaks": [{"naptanId": "910GPURLEYO", "zone": "C", "modes": "N"}], "Putney": [{"naptanId": "910GPUTNEY", "zone": "C", "modes": "N"}], "Queenstown Road Battersea": [{"naptanId": "910GQTRDBAT", "zone": "C", "modes": "N"}], "Raynes Park": [{"naptanId": "910GRAYNSPK", "zone": "C", "modes": "N"}], "Ravensbourne": [{"naptanId": "910GRBRN", "zone": "C", "modes": "N"}], "Riddlesdown": [{"naptanId": "910GRDLSDWN", "zone": "C", "modes": "N"}], "Reedham": [{"naptanId": "910GREEDHMS", "zone": "C", "modes": "N"}], "Rainham": [{"naptanId": "910GRNHAME", "zone": "C", "modes": "N"}], "South Bermondsey": [{"naptanId": "910GSBRMNDS", "zone": "C", "modes": "N"}], "South Croydon": [{"naptanId": "910GSCROYDN", "zone": "C", "modes": "N"}], "Sudbury Hill Harrow": [{"naptanId": "910GSDBRYHH", "zone": "C", "modes": "N"}], "Sudbury & Harrow Road": [{"naptanId": "910GSDBRYHR", "zone": "C", "modes": "N"}], "Sanderstead": [{"naptanId": "910GSDSD", "zone": "C", "modes": "N"}], "Selhurst": [{"naptanId": "910GSELHRST", "zone": "C", "modes": "N"}], "South Greenford": [{"naptanId": "910GSGFORD", "zone": "C", "modes": "N"}], "St Helier": [{"naptanId": "910GSHLIER", "zone": "C", "modes": "N"}], "Shepherd's Bush": [{"naptanId": "910GSHPDSB", "zone": "C", "modes": "N"}], "Shortlands": [{"naptanId": "910GSHRTLND", "zone": "C", "modes": "N"}], "Sidcup": [{"naptanId": "910GSIDCUP", "zone": "C", "modes": "N"}], "Slade Green": [{"naptanId": "910GSLADEGN", "zone": "C", "modes": "N"}], "South Merton": [{"naptanId": "910GSMERTON", "zone": "C", "modes": "N"}], "Sundridge Park": [{"naptanId": "910GSNDP", "zone": "C", "modes": "N"}], "St Johns": [{"naptanId": "910GSTJOHNS", "zone": "C", "modes": "N"}], "St Margarets": [{"naptanId": "910GSTMGTS", "zone": "C", "modes": "N"}], "St Mary Cray": [{"naptanId": "910GSTMRYC", "zone": "C", "modes": "N"}], "St Pancras International": [{"naptanId": "910GSTPADOM", "zone": "C", "modes": "N"}], "Streatham": [{"naptanId": "910GSTRETHM", "zone": "C", "modes": "N"}], "Streatham Common": [{"naptanId": "910GSTRHCOM", "zone": "C", "modes": "N"}], "Streatham Hill": [{"naptanId": "910GSTRHILL", "zone": "C", "modes": "N"}], "Strawberry Hill": [{"naptanId": "910GSTRWBYH", "zone": "C", "modes": "N"}], "Surbiton": [{"naptanId": "910GSURBITN", "zone": "C", "modes": "N"}], "Sutton": [{"naptanId": "910GSUTTON", "zone": "C", "modes": "N"}], "Sutton Common": [{"naptanId": "910GSUTTONC", "zone": "C", "modes": "N"}], "Sydenham Hill": [{"naptanId": "910GSYDNHMH", "zone": "C", "modes": "N"}], "Syon Lane": [{"naptanId": "910GSYONLA", "zone": "C", "modes": "N"}], "Teddington": [{"naptanId": "910GTEDNGTN", "zone": "C", "modes": "N"}], "Thornton Heath": [{"naptanId": "910GTHTH", "zone": "C", "modes": "N"}], "Tolworth": [{"naptanId": "910GTOLWTH", "zone": "C", "modes": "N"}], "Tooting": [{"naptanId": "910GTOOTING", "zone": "C", "modes": "N"}], "Tulse Hill": [{"naptanId": "910GTULSEH", "zone": "C", "modes": "N"}], "Twickenham": [{"naptanId": "910GTWCKNHM", "zone": "C", "modes": "N"}], "London Vauxhall": [{"naptanId": "910GVAUXHLM", "zone": "C", "modes": "N"}], "Waddon": [{"naptanId": "910GWADDON", "zone": "C", "modes": "N"}], "Wallington": [{"naptanId": "910GWALNGTN", "zone": "C", "modes": "N"}], "Wandsworth Common": [{"naptanId": "910GWANDCMN", "zone": "C", "modes": "N"}], "London Waterloo": [{"naptanId": "910GWATRLMN", "zone": "C", "modes": "N"}], "Westcombe Park": [{"naptanId": "910GWCOMBEP", "zone": "C", "modes": "N"}], "Woodmansterne": [{"naptanId": "910GWDMNSTR", "zone": "C", "modes": "N"}], "West Dulwich": [{"naptanId": "910GWDULWCH", "zone": "C", "modes": "N"}], "Wandsworth Town": [{"naptanId": "910GWDWTOWN", "zone": "C", "modes": "N"}], "Welling": [{"naptanId": "910GWELLING", "zone": "C", "modes": "N"}], "Wembley Stadium": [{"naptanId": "910GWEMBLSM", "zone": "C", "modes": "N"}], "West Hampstead Overground": [{"naptanId": "910GWHMDSTD", "zone": "C", "modes": "N"}], "West Hampstead Thameslink": [{"naptanId": "910GWHMPSTM", "zone": "C", "modes": "N"}], "Whitton": [{"naptanId": "910GWHTTON", "zone": "C", "modes": "N"}], "Wimbledon Chase": [{"naptanId": "910GWIMLCHS", "zone": "C", "modes": "N"}], "Waterloo East": [{"naptanId": "910GWLOE", "zone": "C", "modes": "N"}], "Winchmore Hill": [{"naptanId": "910GWNMHILL", "zone": "C", "modes": "N"}], "West Norwood": [{"naptanId": "910GWNORWOD", "zone": "C", "modes": "N"}], "Woolwich Dockyard": [{"naptanId": "910GWOLWCDY", "zone": "C", "modes": "N"}], "Worcester Park": [{"naptanId": "910GWRCSTRP", "zone": "C", "modes": "N"}], "West Sutton": [{"naptanId": "910GWSUTTON", "zone": "C", "modes": "N"}], "West Wickham": [{"naptanId": "910GWWICKHM", "zone": "C", "modes": "N"}]}
+{
+    "Baker Street": [
+        {
+            "naptanId": "940GZZLUBST",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Charing Cross": [
+        {
+            "naptanId": "940GZZLUCHX",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Elephant & Castle": [
+        {
+            "naptanId": "940GZZLUEAC",
+            "zone": "1/2",
+            "modes": "T"
+        }
+    ],
+    "Embankment": [
+        {
+            "naptanId": "940GZZLUEMB",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Edgware Road": [
+        {
+            "naptanId": "940GZZLUERB",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "940GZZLUERC",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Harrow & Wealdstone": [
+        {
+            "naptanId": "940GZZLUHAW",
+            "zone": "5",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GHROW",
+            "zone": "5",
+            "modes": "ON"
+        }
+    ],
+    "Harlesden": [
+        {
+            "naptanId": "940GZZLUHSN",
+            "zone": "3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GHARLSDN",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Kenton": [
+        {
+            "naptanId": "940GZZLUKEN",
+            "zone": "4",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GKTON",
+            "zone": "4",
+            "modes": "O"
+        }
+    ],
+    "Kilburn Park": [
+        {
+            "naptanId": "940GZZLUKPK",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Kensal Green": [
+        {
+            "naptanId": "940GZZLUKSL",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GKENSLG",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Lambeth North": [
+        {
+            "naptanId": "940GZZLULBN",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Maida Vale": [
+        {
+            "naptanId": "940GZZLUMVL",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Marylebone": [
+        {
+            "naptanId": "940GZZLUMYB",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "North Wembley": [
+        {
+            "naptanId": "940GZZLUNWY",
+            "zone": "4",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GNWEMBLY",
+            "zone": "4",
+            "modes": "O"
+        }
+    ],
+    "Oxford Circus": [
+        {
+            "naptanId": "940GZZLUOXC",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Paddington": [
+        {
+            "naptanId": "940GZZLUPAC",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "940GZZLUPAH",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GPADTLL",
+            "zone": "1",
+            "modes": "E"
+        },
+        {
+            "naptanId": "910GPADTON",
+            "zone": "1",
+            "modes": "EN"
+        }
+    ],
+    "Piccadilly Circus": [
+        {
+            "naptanId": "940GZZLUPCC",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Queen's Park": [
+        {
+            "naptanId": "940GZZLUQPS",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Regent's Park": [
+        {
+            "naptanId": "940GZZLURGP",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Stonebridge Park": [
+        {
+            "naptanId": "940GZZLUSGP",
+            "zone": "3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GSTNBGPK",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "South Kenton": [
+        {
+            "naptanId": "940GZZLUSKT",
+            "zone": "4",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GSKENTON",
+            "zone": "4",
+            "modes": "O"
+        }
+    ],
+    "Willesden Junction": [
+        {
+            "naptanId": "940GZZLUWJN",
+            "zone": "2/3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GWLSDJHL",
+            "zone": "2/3",
+            "modes": "O"
+        }
+    ],
+    "Warwick Avenue": [
+        {
+            "naptanId": "940GZZLUWKA",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Waterloo": [
+        {
+            "naptanId": "940GZZLUWLO",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Wembley Central": [
+        {
+            "naptanId": "940GZZLUWYC",
+            "zone": "4",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GWMBY",
+            "zone": "4",
+            "modes": "ON"
+        }
+    ],
+    "Barkingside": [
+        {
+            "naptanId": "940GZZLUBKE",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Buckhurst Hill": [
+        {
+            "naptanId": "940GZZLUBKH",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Bethnal Green": [
+        {
+            "naptanId": "940GZZLUBLG",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GBTHNLGR",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Bond Street": [
+        {
+            "naptanId": "940GZZLUBND",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GBONDST",
+            "zone": "1",
+            "modes": "E"
+        }
+    ],
+    "Bank": [
+        {
+            "naptanId": "940GZZLUBNK",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "940GZZDLBNK",
+            "zone": "1",
+            "modes": "D"
+        }
+    ],
+    "Chancery Lane": [
+        {
+            "naptanId": "940GZZLUCHL",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Chigwell": [
+        {
+            "naptanId": "940GZZLUCWL",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Debden": [
+        {
+            "naptanId": "940GZZLUDBN",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "East Acton": [
+        {
+            "naptanId": "940GZZLUEAN",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Ealing Broadway": [
+        {
+            "naptanId": "940GZZLUEBY",
+            "zone": "3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GEALINGB",
+            "zone": "3",
+            "modes": "EN"
+        }
+    ],
+    "Epping": [
+        {
+            "naptanId": "940GZZLUEPG",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Fairlop": [
+        {
+            "naptanId": "940GZZLUFLP",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Greenford": [
+        {
+            "naptanId": "940GZZLUGFD",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Grange Hill": [
+        {
+            "naptanId": "940GZZLUGGH",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Gants Hill": [
+        {
+            "naptanId": "940GZZLUGTH",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Holborn": [
+        {
+            "naptanId": "940GZZLUHBN",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Hanger Lane": [
+        {
+            "naptanId": "940GZZLUHGR",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Hainault": [
+        {
+            "naptanId": "940GZZLUHLT",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Holland Park": [
+        {
+            "naptanId": "940GZZLUHPK",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Loughton": [
+        {
+            "naptanId": "940GZZLULGN",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Lancaster Gate": [
+        {
+            "naptanId": "940GZZLULGT",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Liverpool Street": [
+        {
+            "naptanId": "940GZZLULVT",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GLIVST",
+            "zone": "1",
+            "modes": "ONE"
+        },
+        {
+            "naptanId": "910GLIVSTLL",
+            "zone": "1",
+            "modes": "E"
+        }
+    ],
+    "Leyton": [
+        {
+            "naptanId": "940GZZLULYN",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Leytonstone": [
+        {
+            "naptanId": "940GZZLULYS",
+            "zone": "3/4",
+            "modes": "T"
+        }
+    ],
+    "Marble Arch": [
+        {
+            "naptanId": "940GZZLUMBA",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Mile End": [
+        {
+            "naptanId": "940GZZLUMED",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "North Acton": [
+        {
+            "naptanId": "940GZZLUNAN",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Newbury Park": [
+        {
+            "naptanId": "940GZZLUNBP",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Notting Hill Gate": [
+        {
+            "naptanId": "940GZZLUNHG",
+            "zone": "1/2",
+            "modes": "T"
+        }
+    ],
+    "Northolt": [
+        {
+            "naptanId": "940GZZLUNHT",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Perivale": [
+        {
+            "naptanId": "940GZZLUPVL",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Queensway": [
+        {
+            "naptanId": "940GZZLUQWY",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Redbridge": [
+        {
+            "naptanId": "940GZZLURBG",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Ruislip Gardens": [
+        {
+            "naptanId": "940GZZLURSG",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Roding Valley": [
+        {
+            "naptanId": "940GZZLURVY",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Shepherd's Bush": [
+        {
+            "naptanId": "940GZZLUSBC",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Snaresbrook": [
+        {
+            "naptanId": "940GZZLUSNB",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "St. Paul's": [
+        {
+            "naptanId": "940GZZLUSPU",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "South Ruislip": [
+        {
+            "naptanId": "940GZZLUSRP",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Stratford": [
+        {
+            "naptanId": "940GZZLUSTD",
+            "zone": "2/3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "940GZZDLSTD",
+            "zone": "2/3",
+            "modes": "D"
+        },
+        {
+            "naptanId": "910GSTFD",
+            "zone": "2/3",
+            "modes": "ONE"
+        }
+    ],
+    "South Woodford": [
+        {
+            "naptanId": "940GZZLUSWF",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Tottenham Court Road": [
+        {
+            "naptanId": "940GZZLUTCR",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GTOTCTRD",
+            "zone": "1",
+            "modes": "E"
+        }
+    ],
+    "Theydon Bois": [
+        {
+            "naptanId": "940GZZLUTHB",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "White City": [
+        {
+            "naptanId": "940GZZLUWCY",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Woodford": [
+        {
+            "naptanId": "940GZZLUWOF",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "West Ruislip": [
+        {
+            "naptanId": "940GZZLUWRP",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Wanstead": [
+        {
+            "naptanId": "940GZZLUWSD",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "West Acton": [
+        {
+            "naptanId": "940GZZLUWTA",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Aldgate": [
+        {
+            "naptanId": "940GZZLUALD",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Barbican": [
+        {
+            "naptanId": "940GZZLUBBN",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Blackfriars": [
+        {
+            "naptanId": "940GZZLUBKF",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Bayswater": [
+        {
+            "naptanId": "940GZZLUBWT",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Cannon Street": [
+        {
+            "naptanId": "940GZZLUCST",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Euston Square": [
+        {
+            "naptanId": "940GZZLUESQ",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Farringdon": [
+        {
+            "naptanId": "940GZZLUFCN",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GFRNDXR",
+            "zone": "1",
+            "modes": "E"
+        }
+    ],
+    "Goldhawk Road": [
+        {
+            "naptanId": "940GZZLUGHK",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Great Portland Street": [
+        {
+            "naptanId": "940GZZLUGPS",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Gloucester Road": [
+        {
+            "naptanId": "940GZZLUGTR",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Hammersmith": [
+        {
+            "naptanId": "940GZZLUHSC",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "940GZZLUHSD",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "High Street Kensington": [
+        {
+            "naptanId": "940GZZLUHSK",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "King's Cross St. Pancras": [
+        {
+            "naptanId": "940GZZLUKSX",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Ladbroke Grove": [
+        {
+            "naptanId": "940GZZLULAD",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Latimer Road": [
+        {
+            "naptanId": "940GZZLULRD",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Moorgate": [
+        {
+            "naptanId": "940GZZLUMGT",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Monument": [
+        {
+            "naptanId": "940GZZLUMMT",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Mansion House": [
+        {
+            "naptanId": "940GZZLUMSH",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Royal Oak": [
+        {
+            "naptanId": "940GZZLURYO",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Shepherd's Bush Market": [
+        {
+            "naptanId": "940GZZLUSBM",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "St. James's Park": [
+        {
+            "naptanId": "940GZZLUSJP",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "South Kensington": [
+        {
+            "naptanId": "940GZZLUSKS",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Sloane Square": [
+        {
+            "naptanId": "940GZZLUSSQ",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Temple": [
+        {
+            "naptanId": "940GZZLUTMP",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Tower Hill": [
+        {
+            "naptanId": "940GZZLUTWH",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Victoria": [
+        {
+            "naptanId": "940GZZLUVIC",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Wood Lane": [
+        {
+            "naptanId": "940GZZLUWLA",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Westminster": [
+        {
+            "naptanId": "940GZZLUWSM",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Westbourne Park": [
+        {
+            "naptanId": "940GZZLUWSP",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Acton Town": [
+        {
+            "naptanId": "940GZZLUACT",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Aldgate East": [
+        {
+            "naptanId": "940GZZLUADE",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Bromley-by-Bow": [
+        {
+            "naptanId": "940GZZLUBBB",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Becontree": [
+        {
+            "naptanId": "940GZZLUBEC",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Barking": [
+        {
+            "naptanId": "940GZZLUBKG",
+            "zone": "4",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GBARKING",
+            "zone": "4",
+            "modes": "ON"
+        }
+    ],
+    "Barons Court": [
+        {
+            "naptanId": "940GZZLUBSC",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Bow Road": [
+        {
+            "naptanId": "940GZZLUBWR",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Chiswick Park": [
+        {
+            "naptanId": "940GZZLUCWP",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Dagenham East": [
+        {
+            "naptanId": "940GZZLUDGE",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Dagenham Heathway": [
+        {
+            "naptanId": "940GZZLUDGY",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Ealing Common": [
+        {
+            "naptanId": "940GZZLUECM",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Earl's Court": [
+        {
+            "naptanId": "940GZZLUECT",
+            "zone": "1/2",
+            "modes": "T"
+        }
+    ],
+    "East Ham": [
+        {
+            "naptanId": "940GZZLUEHM",
+            "zone": "3/4",
+            "modes": "T"
+        }
+    ],
+    "Elm Park": [
+        {
+            "naptanId": "940GZZLUEPK",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "East Putney": [
+        {
+            "naptanId": "940GZZLUEPY",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Fulham Broadway": [
+        {
+            "naptanId": "940GZZLUFBY",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Gunnersbury": [
+        {
+            "naptanId": "940GZZLUGBY",
+            "zone": "3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GGNRSBRY",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Hornchurch": [
+        {
+            "naptanId": "940GZZLUHCH",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Kensington (Olympia)": [
+        {
+            "naptanId": "940GZZLUKOY",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GKENOLYM",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Kew Gardens": [
+        {
+            "naptanId": "940GZZLUKWG",
+            "zone": "3/4",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GKEWGRDN",
+            "zone": "3/4",
+            "modes": "O"
+        }
+    ],
+    "Plaistow": [
+        {
+            "naptanId": "940GZZLUPLW",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Parsons Green": [
+        {
+            "naptanId": "940GZZLUPSG",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Putney Bridge": [
+        {
+            "naptanId": "940GZZLUPYB",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Richmond": [
+        {
+            "naptanId": "940GZZLURMD",
+            "zone": "4",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GRICHMND",
+            "zone": "4",
+            "modes": "ON"
+        }
+    ],
+    "Ravenscourt Park": [
+        {
+            "naptanId": "940GZZLURVP",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Stamford Brook": [
+        {
+            "naptanId": "940GZZLUSFB",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Southfields": [
+        {
+            "naptanId": "940GZZLUSFS",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Stepney Green": [
+        {
+            "naptanId": "940GZZLUSGN",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Turnham Green": [
+        {
+            "naptanId": "940GZZLUTNG",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Upminster Bridge": [
+        {
+            "naptanId": "940GZZLUUPB",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Upton Park": [
+        {
+            "naptanId": "940GZZLUUPK",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Upminster": [
+        {
+            "naptanId": "940GZZLUUPM",
+            "zone": "6",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GUPMNSTR",
+            "zone": "6",
+            "modes": "ON"
+        }
+    ],
+    "Upney": [
+        {
+            "naptanId": "940GZZLUUPY",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "West Brompton": [
+        {
+            "naptanId": "940GZZLUWBN",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GWBRMPTN",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "West Ham": [
+        {
+            "naptanId": "940GZZLUWHM",
+            "zone": "2/3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "940GZZDLWHM",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Wimbledon": [
+        {
+            "naptanId": "940GZZLUWIM",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Wimbledon Park": [
+        {
+            "naptanId": "940GZZLUWIP",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "West Kensington": [
+        {
+            "naptanId": "940GZZLUWKN",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Whitechapel": [
+        {
+            "naptanId": "940GZZLUWPL",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GWCHAPEL",
+            "zone": "2",
+            "modes": "O"
+        },
+        {
+            "naptanId": "910GWCHAPXR",
+            "zone": "2",
+            "modes": "E"
+        }
+    ],
+    "Bermondsey": [
+        {
+            "naptanId": "940GZZLUBMY",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Canning Town": [
+        {
+            "naptanId": "940GZZLUCGT",
+            "zone": "2/3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "940GZZDLCGT",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Canons Park": [
+        {
+            "naptanId": "940GZZLUCPK",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Canada Water": [
+        {
+            "naptanId": "940GZZLUCWR",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GCNDAW",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Canary Wharf": [
+        {
+            "naptanId": "940GZZLUCYF",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "940GZZDLCAN",
+            "zone": "2",
+            "modes": "D"
+        },
+        {
+            "naptanId": "910GCANWHRF",
+            "zone": "2",
+            "modes": "E"
+        }
+    ],
+    "Dollis Hill": [
+        {
+            "naptanId": "940GZZLUDOH",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Finchley Road": [
+        {
+            "naptanId": "940GZZLUFYR",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Green Park": [
+        {
+            "naptanId": "940GZZLUGPK",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Kilburn": [
+        {
+            "naptanId": "940GZZLUKBN",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Kingsbury": [
+        {
+            "naptanId": "940GZZLUKBY",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "London Bridge": [
+        {
+            "naptanId": "940GZZLULNB",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Neasden": [
+        {
+            "naptanId": "940GZZLUNDN",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "North Greenwich": [
+        {
+            "naptanId": "940GZZLUNGW",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Queensbury": [
+        {
+            "naptanId": "940GZZLUQBY",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "St. John's Wood": [
+        {
+            "naptanId": "940GZZLUSJW",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Stanmore": [
+        {
+            "naptanId": "940GZZLUSTM",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Swiss Cottage": [
+        {
+            "naptanId": "940GZZLUSWC",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Southwark": [
+        {
+            "naptanId": "940GZZLUSWK",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "West Hampstead": [
+        {
+            "naptanId": "940GZZLUWHP",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GWHMDSTD",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Willesden Green": [
+        {
+            "naptanId": "940GZZLUWIG",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Wembley Park": [
+        {
+            "naptanId": "940GZZLUWYP",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Amersham": [
+        {
+            "naptanId": "940GZZLUAMS",
+            "zone": "9",
+            "modes": "T"
+        }
+    ],
+    "Chalfont & Latimer": [
+        {
+            "naptanId": "940GZZLUCAL",
+            "zone": "8",
+            "modes": "T"
+        }
+    ],
+    "Chesham": [
+        {
+            "naptanId": "940GZZLUCSM",
+            "zone": "9",
+            "modes": "T"
+        }
+    ],
+    "Croxley": [
+        {
+            "naptanId": "940GZZLUCXY",
+            "zone": "7",
+            "modes": "T"
+        }
+    ],
+    "Chorleywood": [
+        {
+            "naptanId": "940GZZLUCYD",
+            "zone": "7",
+            "modes": "T"
+        }
+    ],
+    "Eastcote": [
+        {
+            "naptanId": "940GZZLUEAE",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Hillingdon": [
+        {
+            "naptanId": "940GZZLUHGD",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Harrow-on-the-Hill": [
+        {
+            "naptanId": "940GZZLUHOH",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Ickenham": [
+        {
+            "naptanId": "940GZZLUICK",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Moor Park": [
+        {
+            "naptanId": "940GZZLUMPK",
+            "zone": "6/7",
+            "modes": "T"
+        }
+    ],
+    "North Harrow": [
+        {
+            "naptanId": "940GZZLUNHA",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Northwick Park": [
+        {
+            "naptanId": "940GZZLUNKP",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Northwood": [
+        {
+            "naptanId": "940GZZLUNOW",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Northwood Hills": [
+        {
+            "naptanId": "940GZZLUNWH",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Pinner": [
+        {
+            "naptanId": "940GZZLUPNR",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Preston Road": [
+        {
+            "naptanId": "940GZZLUPRD",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Rickmansworth": [
+        {
+            "naptanId": "940GZZLURKW",
+            "zone": "7",
+            "modes": "T"
+        }
+    ],
+    "Ruislip Manor": [
+        {
+            "naptanId": "940GZZLURSM",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Ruislip": [
+        {
+            "naptanId": "940GZZLURSP",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Rayners Lane": [
+        {
+            "naptanId": "940GZZLURYL",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Uxbridge": [
+        {
+            "naptanId": "940GZZLUUXB",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Watford": [
+        {
+            "naptanId": "940GZZLUWAF",
+            "zone": "7",
+            "modes": "T"
+        }
+    ],
+    "West Harrow": [
+        {
+            "naptanId": "940GZZLUWHW",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Battersea Power": [
+        {
+            "naptanId": "940GZZBPSUST",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Archway": [
+        {
+            "naptanId": "940GZZLUACY",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Angel": [
+        {
+            "naptanId": "940GZZLUAGL",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Balham": [
+        {
+            "naptanId": "940GZZLUBLM",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Borough": [
+        {
+            "naptanId": "940GZZLUBOR",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Burnt Oak": [
+        {
+            "naptanId": "940GZZLUBTK",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Brent Cross": [
+        {
+            "naptanId": "940GZZLUBTX",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Belsize Park": [
+        {
+            "naptanId": "940GZZLUBZP",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Chalk Farm": [
+        {
+            "naptanId": "940GZZLUCFM",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Colindale": [
+        {
+            "naptanId": "940GZZLUCND",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Clapham Common": [
+        {
+            "naptanId": "940GZZLUCPC",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Clapham North": [
+        {
+            "naptanId": "940GZZLUCPN",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Clapham South": [
+        {
+            "naptanId": "940GZZLUCPS",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Colliers Wood": [
+        {
+            "naptanId": "940GZZLUCSD",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Camden Town": [
+        {
+            "naptanId": "940GZZLUCTN",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "East Finchley": [
+        {
+            "naptanId": "940GZZLUEFY",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Edgware": [
+        {
+            "naptanId": "940GZZLUEGW",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Euston": [
+        {
+            "naptanId": "940GZZLUEUS",
+            "zone": "1",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GEUSTON",
+            "zone": "1",
+            "modes": "ON"
+        }
+    ],
+    "Finchley Central": [
+        {
+            "naptanId": "940GZZLUFYC",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Goodge Street": [
+        {
+            "naptanId": "940GZZLUGDG",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Golders Green": [
+        {
+            "naptanId": "940GZZLUGGN",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "High Barnet": [
+        {
+            "naptanId": "940GZZLUHBT",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Hendon Central": [
+        {
+            "naptanId": "940GZZLUHCL",
+            "zone": "3/4",
+            "modes": "T"
+        }
+    ],
+    "Highgate": [
+        {
+            "naptanId": "940GZZLUHGT",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Hampstead": [
+        {
+            "naptanId": "940GZZLUHTD",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "Kennington": [
+        {
+            "naptanId": "940GZZLUKNG",
+            "zone": "1/2",
+            "modes": "T"
+        }
+    ],
+    "Kentish Town": [
+        {
+            "naptanId": "940GZZLUKSH",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Leicester Square": [
+        {
+            "naptanId": "940GZZLULSQ",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Morden": [
+        {
+            "naptanId": "940GZZLUMDN",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Mill Hill East": [
+        {
+            "naptanId": "940GZZLUMHL",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Mornington Crescent": [
+        {
+            "naptanId": "940GZZLUMTC",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Old Street": [
+        {
+            "naptanId": "940GZZLUODS",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Oval": [
+        {
+            "naptanId": "940GZZLUOVL",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Stockwell": [
+        {
+            "naptanId": "940GZZLUSKW",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "South Wimbledon": [
+        {
+            "naptanId": "940GZZLUSWN",
+            "zone": "3/4",
+            "modes": "T"
+        }
+    ],
+    "Totteridge & Whetstone": [
+        {
+            "naptanId": "940GZZLUTAW",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Tooting Bec": [
+        {
+            "naptanId": "940GZZLUTBC",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Tooting Broadway": [
+        {
+            "naptanId": "940GZZLUTBY",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Tufnell Park": [
+        {
+            "naptanId": "940GZZLUTFP",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "West Finchley": [
+        {
+            "naptanId": "940GZZLUWFN",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Woodside Park": [
+        {
+            "naptanId": "940GZZLUWOP",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Warren Street": [
+        {
+            "naptanId": "940GZZLUWRR",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Nine Elms": [
+        {
+            "naptanId": "940GZZNEUGST",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Alperton": [
+        {
+            "naptanId": "940GZZLUALP",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Arnos Grove": [
+        {
+            "naptanId": "940GZZLUASG",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Arsenal": [
+        {
+            "naptanId": "940GZZLUASL",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Bounds Green": [
+        {
+            "naptanId": "940GZZLUBDS",
+            "zone": "3/4",
+            "modes": "T"
+        }
+    ],
+    "Boston Manor": [
+        {
+            "naptanId": "940GZZLUBOS",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Caledonian Road": [
+        {
+            "naptanId": "940GZZLUCAR",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Covent Garden": [
+        {
+            "naptanId": "940GZZLUCGN",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Cockfosters": [
+        {
+            "naptanId": "940GZZLUCKS",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Finsbury Park": [
+        {
+            "naptanId": "940GZZLUFPK",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Hatton Cross": [
+        {
+            "naptanId": "940GZZLUHNX",
+            "zone": "5/6",
+            "modes": "T"
+        }
+    ],
+    "Hyde Park Corner": [
+        {
+            "naptanId": "940GZZLUHPC",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Heathrow Terminal 4": [
+        {
+            "naptanId": "940GZZLUHR4",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Heathrow Terminal 5": [
+        {
+            "naptanId": "940GZZLUHR5",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Heathrow Terminals 2 & 3": [
+        {
+            "naptanId": "940GZZLUHRC",
+            "zone": "6",
+            "modes": "T"
+        }
+    ],
+    "Hounslow Central": [
+        {
+            "naptanId": "940GZZLUHWC",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Hounslow East": [
+        {
+            "naptanId": "940GZZLUHWE",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Hounslow West": [
+        {
+            "naptanId": "940GZZLUHWT",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Holloway Road": [
+        {
+            "naptanId": "940GZZLUHWY",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Knightsbridge": [
+        {
+            "naptanId": "940GZZLUKNB",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Manor House": [
+        {
+            "naptanId": "940GZZLUMRH",
+            "zone": "2/3",
+            "modes": "T"
+        }
+    ],
+    "North Ealing": [
+        {
+            "naptanId": "940GZZLUNEN",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Northfields": [
+        {
+            "naptanId": "940GZZLUNFD",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Oakwood": [
+        {
+            "naptanId": "940GZZLUOAK",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Osterley": [
+        {
+            "naptanId": "940GZZLUOSY",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Park Royal": [
+        {
+            "naptanId": "940GZZLUPKR",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Russell Square": [
+        {
+            "naptanId": "940GZZLURSQ",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "South Ealing": [
+        {
+            "naptanId": "940GZZLUSEA",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Southgate": [
+        {
+            "naptanId": "940GZZLUSGT",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "South Harrow": [
+        {
+            "naptanId": "940GZZLUSHH",
+            "zone": "5",
+            "modes": "T"
+        }
+    ],
+    "Sudbury Hill": [
+        {
+            "naptanId": "940GZZLUSUH",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Sudbury Town": [
+        {
+            "naptanId": "940GZZLUSUT",
+            "zone": "4",
+            "modes": "T"
+        }
+    ],
+    "Turnpike Lane": [
+        {
+            "naptanId": "940GZZLUTPN",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Wood Green": [
+        {
+            "naptanId": "940GZZLUWOG",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Blackhorse Road": [
+        {
+            "naptanId": "940GZZLUBLR",
+            "zone": "3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GBLCHSRD",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Brixton": [
+        {
+            "naptanId": "940GZZLUBXN",
+            "zone": "2",
+            "modes": "T"
+        }
+    ],
+    "Highbury & Islington": [
+        {
+            "naptanId": "940GZZLUHAI",
+            "zone": "2",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GHGHI",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Pimlico": [
+        {
+            "naptanId": "940GZZLUPCO",
+            "zone": "1",
+            "modes": "T"
+        }
+    ],
+    "Seven Sisters": [
+        {
+            "naptanId": "940GZZLUSVS",
+            "zone": "3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GSEVNSIS",
+            "zone": "3",
+            "modes": "ON"
+        }
+    ],
+    "Tottenham Hale": [
+        {
+            "naptanId": "940GZZLUTMH",
+            "zone": "3",
+            "modes": "T"
+        }
+    ],
+    "Vauxhall": [
+        {
+            "naptanId": "940GZZLUVXL",
+            "zone": "1/2",
+            "modes": "T"
+        }
+    ],
+    "Walthamstow Central": [
+        {
+            "naptanId": "940GZZLUWWL",
+            "zone": "3",
+            "modes": "T"
+        },
+        {
+            "naptanId": "910GWLTWCEN",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Abbey Road": [
+        {
+            "naptanId": "940GZZDLABR",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "All Saints": [
+        {
+            "naptanId": "940GZZDLALL",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Beckton": [
+        {
+            "naptanId": "940GZZDLBEC",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Blackwall": [
+        {
+            "naptanId": "940GZZDLBLA",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Bow Church": [
+        {
+            "naptanId": "940GZZDLBOW",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Beckton Park": [
+        {
+            "naptanId": "940GZZDLBPK",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Crossharbour": [
+        {
+            "naptanId": "940GZZDLCLA",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Custom House (for ExCel)": [
+        {
+            "naptanId": "940GZZDLCUS",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Cutty Sark (for Maritime Greenwich)": [
+        {
+            "naptanId": "940GZZDLCUT",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Cyprus": [
+        {
+            "naptanId": "940GZZDLCYP",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Deptford Bridge": [
+        {
+            "naptanId": "940GZZDLDEP",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Devons Road": [
+        {
+            "naptanId": "940GZZDLDEV",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "East India": [
+        {
+            "naptanId": "940GZZDLEIN",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Elverson Road": [
+        {
+            "naptanId": "940GZZDLELV",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Gallions Reach": [
+        {
+            "naptanId": "940GZZDLGAL",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Greenwich": [
+        {
+            "naptanId": "940GZZDLGRE",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Heron Quays": [
+        {
+            "naptanId": "940GZZDLHEQ",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Island Gardens": [
+        {
+            "naptanId": "940GZZDLISL",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "King George V": [
+        {
+            "naptanId": "940GZZDLKGV",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "London City Airport": [
+        {
+            "naptanId": "940GZZDLLCA",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Langdon Park": [
+        {
+            "naptanId": "940GZZDLLDP",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Lewisham": [
+        {
+            "naptanId": "940GZZDLLEW",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Limehouse": [
+        {
+            "naptanId": "940GZZDLLIM",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Mudchute": [
+        {
+            "naptanId": "940GZZDLMUD",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Pontoon Dock": [
+        {
+            "naptanId": "940GZZDLPDK",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Poplar": [
+        {
+            "naptanId": "940GZZDLPOP",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Prince Regent": [
+        {
+            "naptanId": "940GZZDLPRE",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Pudding Mill Lane": [
+        {
+            "naptanId": "940GZZDLPUD",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Royal Albert": [
+        {
+            "naptanId": "940GZZDLRAL",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Royal Victoria": [
+        {
+            "naptanId": "940GZZDLRVC",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Shadwell": [
+        {
+            "naptanId": "940GZZDLSHA",
+            "zone": "2",
+            "modes": "D"
+        },
+        {
+            "naptanId": "910GSHADWEL",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Stratford High Street": [
+        {
+            "naptanId": "940GZZDLSHS",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Stratford International": [
+        {
+            "naptanId": "940GZZDLSIT",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "South Quay": [
+        {
+            "naptanId": "940GZZDLSOQ",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Star Lane": [
+        {
+            "naptanId": "940GZZDLSTL",
+            "zone": "2/3",
+            "modes": "D"
+        }
+    ],
+    "Tower Gateway": [
+        {
+            "naptanId": "940GZZDLTWG",
+            "zone": "1",
+            "modes": "D"
+        }
+    ],
+    "Westferry": [
+        {
+            "naptanId": "940GZZDLWFE",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "West India Quay": [
+        {
+            "naptanId": "940GZZDLWIQ",
+            "zone": "2",
+            "modes": "D"
+        }
+    ],
+    "Woolwich Arsenal": [
+        {
+            "naptanId": "940GZZDLWLA",
+            "zone": "4",
+            "modes": "D"
+        }
+    ],
+    "West Silvertown": [
+        {
+            "naptanId": "940GZZDLWSV",
+            "zone": "3",
+            "modes": "D"
+        }
+    ],
+    "Emerson Park": [
+        {
+            "naptanId": "910GEMRSPKH",
+            "zone": "6",
+            "modes": "O"
+        }
+    ],
+    "Romford": [
+        {
+            "naptanId": "910GROMFORD",
+            "zone": "6",
+            "modes": "ONE"
+        }
+    ],
+    "Bushey": [
+        {
+            "naptanId": "910GBUSHYDC",
+            "zone": "8",
+            "modes": "O"
+        }
+    ],
+    "Carpenders Park": [
+        {
+            "naptanId": "910GCRPNDPK",
+            "zone": "7",
+            "modes": "O"
+        }
+    ],
+    "Headstone Lane": [
+        {
+            "naptanId": "910GHEDSTNL",
+            "zone": "5",
+            "modes": "O"
+        }
+    ],
+    "Hatch End": [
+        {
+            "naptanId": "910GHTCHEND",
+            "zone": "6",
+            "modes": "O"
+        }
+    ],
+    "Kilburn High Road": [
+        {
+            "naptanId": "910GKLBRNHR",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Queens Park": [
+        {
+            "naptanId": "910GQPRK",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "South Hampstead": [
+        {
+            "naptanId": "910GSHMPSTD",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Watford High Street": [
+        {
+            "naptanId": "910GWATFDHS",
+            "zone": "8",
+            "modes": "O"
+        }
+    ],
+    "Watford Junction": [
+        {
+            "naptanId": "910GWATFJDC",
+            "zone": "C",
+            "modes": "O"
+        }
+    ],
+    "Acton Central": [
+        {
+            "naptanId": "910GACTNCTL",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Brondesbury": [
+        {
+            "naptanId": "910GBRBY",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Brondesbury Park": [
+        {
+            "naptanId": "910GBRBYPK",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Caledonian Road & Barnsbury": [
+        {
+            "naptanId": "910GCLDNNRB",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Clapham Junction": [
+        {
+            "naptanId": "910GCLPHMJ1",
+            "zone": "C",
+            "modes": "O"
+        },
+        {
+            "naptanId": "910GCLPHMJC",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Camden Road": [
+        {
+            "naptanId": "910GCMDNRD",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Canonbury": [
+        {
+            "naptanId": "910GCNNB",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Imperial Wharf": [
+        {
+            "naptanId": "910GCSEAH",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Dalston Kingsland": [
+        {
+            "naptanId": "910GDALSKLD",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Finchley Road & Frognal": [
+        {
+            "naptanId": "910GFNCHLYR",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Gospel Oak": [
+        {
+            "naptanId": "910GGOSPLOK",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Hackney Central": [
+        {
+            "naptanId": "910GHACKNYC",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Hackney Wick": [
+        {
+            "naptanId": "910GHACKNYW",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Hampstead Heath": [
+        {
+            "naptanId": "910GHMPSTDH",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Homerton": [
+        {
+            "naptanId": "910GHOMRTON",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Kensal Rise": [
+        {
+            "naptanId": "910GKENR",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Kentish Town West": [
+        {
+            "naptanId": "910GKNTSHTW",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "South Acton": [
+        {
+            "naptanId": "910GSACTON",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Shepherds Bush": [
+        {
+            "naptanId": "910GSHPDSB",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Barking Riverside": [
+        {
+            "naptanId": "910GBARKRIV",
+            "zone": "4",
+            "modes": "O"
+        }
+    ],
+    "Crouch Hill": [
+        {
+            "naptanId": "910GCROUCHH",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Harringay Green Lanes": [
+        {
+            "naptanId": "910GHRGYGL",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Leyton Midland Road": [
+        {
+            "naptanId": "910GLEYTNMR",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Leytonstone High Road": [
+        {
+            "naptanId": "910GLYTNSHR",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "South Tottenham": [
+        {
+            "naptanId": "910GSTOTNHM",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Upper Holloway": [
+        {
+            "naptanId": "910GUPRHLWY",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Woodgrange Park": [
+        {
+            "naptanId": "910GWDGRNPK",
+            "zone": "3/4",
+            "modes": "O"
+        }
+    ],
+    "Walthamstow Queens Road": [
+        {
+            "naptanId": "910GWLTHQRD",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Wanstead Park": [
+        {
+            "naptanId": "910GWNSTDPK",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Bush Hill Park": [
+        {
+            "naptanId": "910GBHILLPK",
+            "zone": "5",
+            "modes": "O"
+        }
+    ],
+    "Bruce Grove": [
+        {
+            "naptanId": "910GBRUCGRV",
+            "zone": "3",
+            "modes": "ON"
+        }
+    ],
+    "Cambridge Heath": [
+        {
+            "naptanId": "910GCAMHTH",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Cheshunt": [
+        {
+            "naptanId": "910GCHESHNT",
+            "zone": "8",
+            "modes": "ON"
+        }
+    ],
+    "Chingford": [
+        {
+            "naptanId": "910GCHINGFD",
+            "zone": "5",
+            "modes": "O"
+        }
+    ],
+    "Clapton": [
+        {
+            "naptanId": "910GCLAPTON",
+            "zone": "2/3",
+            "modes": "ON"
+        }
+    ],
+    "Edmonton Green": [
+        {
+            "naptanId": "910GEDMNGRN",
+            "zone": "4",
+            "modes": "ON"
+        }
+    ],
+    "Enfield Town": [
+        {
+            "naptanId": "910GENFLDTN",
+            "zone": "5",
+            "modes": "O"
+        }
+    ],
+    "Hackney Downs": [
+        {
+            "naptanId": "910GHAKNYNM",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Highams Park": [
+        {
+            "naptanId": "910GHGHMSPK",
+            "zone": "4",
+            "modes": "O"
+        }
+    ],
+    "Fields": [
+        {
+            "naptanId": "910GLONFLDS",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Rectory Road": [
+        {
+            "naptanId": "910GRCTRYRD",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Southbury": [
+        {
+            "naptanId": "910GSBURY",
+            "zone": "5",
+            "modes": "ON"
+        }
+    ],
+    "Silver Street": [
+        {
+            "naptanId": "910GSIVRST",
+            "zone": "4",
+            "modes": "ON"
+        }
+    ],
+    "St James Street": [
+        {
+            "naptanId": "910GSTJMSST",
+            "zone": "3",
+            "modes": "O"
+        }
+    ],
+    "Stoke Newington": [
+        {
+            "naptanId": "910GSTKNWNG",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Stamford Hill": [
+        {
+            "naptanId": "910GSTMFDHL",
+            "zone": "3",
+            "modes": "ON"
+        }
+    ],
+    "Theobalds Grove": [
+        {
+            "naptanId": "910GTHBLDSG",
+            "zone": "7",
+            "modes": "ON"
+        }
+    ],
+    "Turkey Street": [
+        {
+            "naptanId": "910GTURKYST",
+            "zone": "6",
+            "modes": "ON"
+        }
+    ],
+    "Wood Street": [
+        {
+            "naptanId": "910GWDST",
+            "zone": "4",
+            "modes": "O"
+        }
+    ],
+    "White Hart Lane": [
+        {
+            "naptanId": "910GWHHRTLA",
+            "zone": "3",
+            "modes": "ON"
+        }
+    ],
+    "Anerley": [
+        {
+            "naptanId": "910GANERLEY",
+            "zone": "4",
+            "modes": "ON"
+        }
+    ],
+    "Brockley": [
+        {
+            "naptanId": "910GBROCKLY",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Clapham High Street": [
+        {
+            "naptanId": "910GCLPHHS",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Crystal Palace": [
+        {
+            "naptanId": "910GCRYSTLP",
+            "zone": "3/4",
+            "modes": "ON"
+        }
+    ],
+    "Dalston Junction": [
+        {
+            "naptanId": "910GDALS",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Denmark Hill": [
+        {
+            "naptanId": "910GDENMRKH",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Forest Hill": [
+        {
+            "naptanId": "910GFORESTH",
+            "zone": "3",
+            "modes": "ON"
+        }
+    ],
+    "Haggerston": [
+        {
+            "naptanId": "910GHAGGERS",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Honor Oak Park": [
+        {
+            "naptanId": "910GHONROPK",
+            "zone": "3",
+            "modes": "ON"
+        }
+    ],
+    "Hoxton": [
+        {
+            "naptanId": "910GHOXTON",
+            "zone": "1/2",
+            "modes": "O"
+        }
+    ],
+    "New Cross Gate": [
+        {
+            "naptanId": "910GNEWXGTE",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Norwood Junction": [
+        {
+            "naptanId": "910GNORWDJ",
+            "zone": "4",
+            "modes": "ON"
+        }
+    ],
+    "New Cross": [
+        {
+            "naptanId": "910GNWCRELL",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Queens Road Peckham": [
+        {
+            "naptanId": "910GPCKHMQD",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Peckham Rye": [
+        {
+            "naptanId": "910GPCKHMRY",
+            "zone": "2",
+            "modes": "ON"
+        }
+    ],
+    "Penge West": [
+        {
+            "naptanId": "910GPENEW",
+            "zone": "4",
+            "modes": "ON"
+        }
+    ],
+    "Rotherhithe": [
+        {
+            "naptanId": "910GRTHERHI",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Shoreditch High Street": [
+        {
+            "naptanId": "910GSHRDHST",
+            "zone": "1",
+            "modes": "O"
+        }
+    ],
+    "Surrey Quays": [
+        {
+            "naptanId": "910GSURREYQ",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Sydenham": [
+        {
+            "naptanId": "910GSYDENHM",
+            "zone": "3",
+            "modes": "ON"
+        }
+    ],
+    "Wapping": [
+        {
+            "naptanId": "910GWAPPING",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "West Croydon": [
+        {
+            "naptanId": "910GWCROYDN",
+            "zone": "5",
+            "modes": "ON"
+        }
+    ],
+    "Wandsworth Road": [
+        {
+            "naptanId": "910GWNDSWRD",
+            "zone": "2",
+            "modes": "O"
+        }
+    ],
+    "Abbey Wood": [
+        {
+            "naptanId": "910GABWDXR",
+            "zone": "4",
+            "modes": "E"
+        }
+    ],
+    "Acton Main Line": [
+        {
+            "naptanId": "910GACTONML",
+            "zone": "3",
+            "modes": "EN"
+        }
+    ],
+    "Burnham (Berks)": [
+        {
+            "naptanId": "910GBNHAM",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "Brentwood": [
+        {
+            "naptanId": "910GBRTWOOD",
+            "zone": "9",
+            "modes": "E"
+        }
+    ],
+    "Chadwell Heath": [
+        {
+            "naptanId": "910GCHDWLHT",
+            "zone": "5",
+            "modes": "E"
+        }
+    ],
+    "Custom House": [
+        {
+            "naptanId": "910GCUSTMHS",
+            "zone": "3",
+            "modes": "E"
+        }
+    ],
+    "Forest Gate": [
+        {
+            "naptanId": "910GFRSTGT",
+            "zone": "3",
+            "modes": "E"
+        }
+    ],
+    "Gidea Park": [
+        {
+            "naptanId": "910GGIDEAPK",
+            "zone": "6",
+            "modes": "EN"
+        }
+    ],
+    "Goodmayes": [
+        {
+            "naptanId": "910GGODMAYS",
+            "zone": "4",
+            "modes": "E"
+        }
+    ],
+    "Hanwell": [
+        {
+            "naptanId": "910GHANWELL",
+            "zone": "4",
+            "modes": "E"
+        }
+    ],
+    "Hayes & Harlington": [
+        {
+            "naptanId": "910GHAYESAH",
+            "zone": "5",
+            "modes": "EN"
+        }
+    ],
+    "Harold Wood": [
+        {
+            "naptanId": "910GHRLDWOD",
+            "zone": "6",
+            "modes": "E"
+        }
+    ],
+    "Heathrow Terminals 2 & 3 Rail": [
+        {
+            "naptanId": "910GHTRWAPT",
+            "zone": "6",
+            "modes": "EN"
+        }
+    ],
+    "Heathrow Terminal 4 Rail": [
+        {
+            "naptanId": "910GHTRWTM4",
+            "zone": "6",
+            "modes": "E"
+        }
+    ],
+    "Heathrow Terminal 5 Rail": [
+        {
+            "naptanId": "910GHTRWTM5",
+            "zone": "6",
+            "modes": "EN"
+        }
+    ],
+    "Ilford": [
+        {
+            "naptanId": "910GILFORD",
+            "zone": "4",
+            "modes": "EN"
+        }
+    ],
+    "Iver": [
+        {
+            "naptanId": "910GIVER",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "Langley (Berks)": [
+        {
+            "naptanId": "910GLANGLEY",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "Manor Park": [
+        {
+            "naptanId": "910GMANRPK",
+            "zone": "3/4",
+            "modes": "E"
+        }
+    ],
+    "Maidenhead": [
+        {
+            "naptanId": "910GMDNHEAD",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "Maryland": [
+        {
+            "naptanId": "910GMRYLAND",
+            "zone": "3",
+            "modes": "E"
+        }
+    ],
+    "Reading": [
+        {
+            "naptanId": "910GRDNGSTN",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "Shenfield": [
+        {
+            "naptanId": "910GSHENFLD",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "Slough": [
+        {
+            "naptanId": "910GSLOUGH",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "Southall": [
+        {
+            "naptanId": "910GSTHALL",
+            "zone": "4",
+            "modes": "EN"
+        }
+    ],
+    "Seven Kings": [
+        {
+            "naptanId": "910GSVNKNGS",
+            "zone": "4",
+            "modes": "EN"
+        }
+    ],
+    "Taplow": [
+        {
+            "naptanId": "910GTAPLOW",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "Twyford": [
+        {
+            "naptanId": "910GTWYFORD",
+            "zone": "C",
+            "modes": "EN"
+        }
+    ],
+    "West Drayton": [
+        {
+            "naptanId": "910GWDRYTON",
+            "zone": "6",
+            "modes": "EN"
+        }
+    ],
+    "West Ealing": [
+        {
+            "naptanId": "910GWEALING",
+            "zone": "3",
+            "modes": "EN"
+        }
+    ],
+    "Woolwich": [
+        {
+            "naptanId": "910GWOLWXR",
+            "zone": "4",
+            "modes": "E"
+        }
+    ],
+    "Albany Park": [
+        {
+            "naptanId": "910GALBNYPK",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Alexandra Palace": [
+        {
+            "naptanId": "910GALEXNDP",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Barnes": [
+        {
+            "naptanId": "910GBARNES",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Battersea Park": [
+        {
+            "naptanId": "910GBATRSPK",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "Beckenham Hill": [
+        {
+            "naptanId": "910GBCKNHMH",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Beckenham Junction": [
+        {
+            "naptanId": "910GBCKNHMJ",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Belmont": [
+        {
+            "naptanId": "910GBELM",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Bellingham": [
+        {
+            "naptanId": "910GBELNGHM",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Belvedere": [
+        {
+            "naptanId": "910GBELVEDR",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Bexley": [
+        {
+            "naptanId": "910GBEXLEY",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Bickley": [
+        {
+            "naptanId": "910GBICKLEY",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Birkbeck": [
+        {
+            "naptanId": "910GBIRKBCK",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "London Blackfriars": [
+        {
+            "naptanId": "910GBLFR",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Blackheath": [
+        {
+            "naptanId": "910GBLKHTH",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Barnes Bridge": [
+        {
+            "naptanId": "910GBNSBDGE",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Brentford": [
+        {
+            "naptanId": "910GBNTFORD",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Bowes Park": [
+        {
+            "naptanId": "910GBOWESPK",
+            "zone": "3/4",
+            "modes": "N"
+        }
+    ],
+    "Brent Cross West": [
+        {
+            "naptanId": "910GBRENTX",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Brimsdown": [
+        {
+            "naptanId": "910GBRIMSDN",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Berrylands": [
+        {
+            "naptanId": "910GBRLANDS",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Barnehurst": [
+        {
+            "naptanId": "910GBRNHRST",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Bromley North": [
+        {
+            "naptanId": "910GBROMLYN",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Bromley South": [
+        {
+            "naptanId": "910GBROMLYS",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Bexleyheath": [
+        {
+            "naptanId": "910GBXLYHTH",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "London Cannon Street": [
+        {
+            "naptanId": "910GCANONST",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Catford Bridge": [
+        {
+            "naptanId": "910GCATFBDG",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Catford": [
+        {
+            "naptanId": "910GCATFORD",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Castle Bar Park": [
+        {
+            "naptanId": "910GCBARPAR",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Crofton Park": [
+        {
+            "naptanId": "910GCFPK",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Cheam": [
+        {
+            "naptanId": "910GCHEAM",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Chiswick": [
+        {
+            "naptanId": "910GCHISWCK",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Chelsfield": [
+        {
+            "naptanId": "910GCHLSFLD",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Chislehurst": [
+        {
+            "naptanId": "910GCHSLHRS",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Chessington North": [
+        {
+            "naptanId": "910GCHSSN",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Chessington South": [
+        {
+            "naptanId": "910GCHSSS",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Clock House": [
+        {
+            "naptanId": "910GCLOCKHS",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Coulsdon South": [
+        {
+            "naptanId": "910GCOLSDNS",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Coulsdon Town": [
+        {
+            "naptanId": "910GCOLSTWN",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Crayford": [
+        {
+            "naptanId": "910GCRFD",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Crews Hill": [
+        {
+            "naptanId": "910GCRHL",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Cricklewood": [
+        {
+            "naptanId": "910GCRKLWD",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Charlton": [
+        {
+            "naptanId": "910GCRLN",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Carshalton Beeches": [
+        {
+            "naptanId": "910GCRSHLTB",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Carshalton": [
+        {
+            "naptanId": "910GCRSHLTN",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "City Thameslink": [
+        {
+            "naptanId": "910GCTMSLNK",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Deptford": [
+        {
+            "naptanId": "910GDEPTFD",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "Dagenham Dock": [
+        {
+            "naptanId": "910GDGNHMDC",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Drayton Green": [
+        {
+            "naptanId": "910GDRAYGRN",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Drayton Park": [
+        {
+            "naptanId": "910GDRYP",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "East Croydon": [
+        {
+            "naptanId": "910GECROYDN",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Eden Park": [
+        {
+            "naptanId": "910GEDPK",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "East Dulwich": [
+        {
+            "naptanId": "910GEDULWCH",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "Elmstead Woods": [
+        {
+            "naptanId": "910GELMW",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Eltham": [
+        {
+            "naptanId": "910GELTHAM",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Enfield Chase": [
+        {
+            "naptanId": "910GENFC",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Enfield Lock": [
+        {
+            "naptanId": "910GENFLDLK",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Erith": [
+        {
+            "naptanId": "910GERITH",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Earlsfield": [
+        {
+            "naptanId": "910GERLFLD",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Essex Road": [
+        {
+            "naptanId": "910GESSEXRD",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "Mitcham Eastfields": [
+        {
+            "naptanId": "910GESTFLDS",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "London Euston": [
+        {
+            "naptanId": "910GEUSTON",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Falconwood": [
+        {
+            "naptanId": "910GFALCNWD",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Feltham": [
+        {
+            "naptanId": "910GFELTHAM",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "London Fenchurch Street": [
+        {
+            "naptanId": "910GFENCHRS",
+            "zone": "C",
+            "modes": "N"
+        }
+    ],
+    "Fulwell": [
+        {
+            "naptanId": "910GFULWELL",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Gipsy Hill": [
+        {
+            "naptanId": "910GGIPSYH",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Gordon Hill": [
+        {
+            "naptanId": "910GGORDONH",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Grange Park": [
+        {
+            "naptanId": "910GGRPK",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Grove Park": [
+        {
+            "naptanId": "910GGRVPK",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Hadley Wood": [
+        {
+            "naptanId": "910GHADLYWD",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Hampton": [
+        {
+            "naptanId": "910GHAMPTON",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Hampton Wick": [
+        {
+            "naptanId": "910GHAMWICK",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Hayes (Kent)": [
+        {
+            "naptanId": "910GHAYS",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Hendon": [
+        {
+            "naptanId": "910GHDON",
+            "zone": "3/4",
+            "modes": "N"
+        }
+    ],
+    "Herne Hill": [
+        {
+            "naptanId": "910GHERNEH",
+            "zone": "2/3",
+            "modes": "N"
+        }
+    ],
+    "Hackbridge": [
+        {
+            "naptanId": "910GHKBG",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Hounslow": [
+        {
+            "naptanId": "910GHOUNSLW",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Harringay": [
+        {
+            "naptanId": "910GHRGY",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Hornsey": [
+        {
+            "naptanId": "910GHRNSY",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Hither Green": [
+        {
+            "naptanId": "910GHTHRGRN",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Haydons Road": [
+        {
+            "naptanId": "910GHYDNSRD",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Isleworth": [
+        {
+            "naptanId": "910GISLEWTH",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Kent House": [
+        {
+            "naptanId": "910GKENTHOS",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Kew Bridge": [
+        {
+            "naptanId": "910GKEWBDGE",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Kingston": [
+        {
+            "naptanId": "910GKGSTON",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Kidbrooke": [
+        {
+            "naptanId": "910GKIDBROK",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Knockholt": [
+        {
+            "naptanId": "910GKNCKHLT",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "London King's Cross": [
+        {
+            "naptanId": "910GKNGX",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Kenley": [
+        {
+            "naptanId": "910GKNLY",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Loughborough Junction": [
+        {
+            "naptanId": "910GLBGHJN",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "Ladywell": [
+        {
+            "naptanId": "910GLDYW",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Lea Bridge": [
+        {
+            "naptanId": "910GLEABDGE",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Lee": [
+        {
+            "naptanId": "910GLEEE",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Lower Sydenham": [
+        {
+            "naptanId": "910GLSYDNHM",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Malden Manor": [
+        {
+            "naptanId": "910GMALDENM",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "London Marylebone": [
+        {
+            "naptanId": "910GMARYLBN",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Maze Hill": [
+        {
+            "naptanId": "910GMAZEH",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Mitcham Junction": [
+        {
+            "naptanId": "910GMITCHMJ",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Mill Hill Broadway": [
+        {
+            "naptanId": "910GMLHB",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Morden South": [
+        {
+            "naptanId": "910GMORDENS",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Mottingham": [
+        {
+            "naptanId": "910GMOTNGHM",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Motspur Park": [
+        {
+            "naptanId": "910GMOTSPRP",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Mortlake": [
+        {
+            "naptanId": "910GMRTLKE",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Meridian Water": [
+        {
+            "naptanId": "910GMWRWSTN",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "New Barnet": [
+        {
+            "naptanId": "910GNBARNET",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "New Beckenham": [
+        {
+            "naptanId": "910GNBCKNHM",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "North Dulwich": [
+        {
+            "naptanId": "910GNDULWCH",
+            "zone": "2/3",
+            "modes": "N"
+        }
+    ],
+    "New Malden": [
+        {
+            "naptanId": "910GNEWMLDN",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "New Southgate": [
+        {
+            "naptanId": "910GNEWSGAT",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Northumberland Park": [
+        {
+            "naptanId": "910GNMBRLPK",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Norbury": [
+        {
+            "naptanId": "910GNORBURY",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Norbiton": [
+        {
+            "naptanId": "910GNRBITON",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "North Sheen": [
+        {
+            "naptanId": "910GNSHEEN",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Northolt Park": [
+        {
+            "naptanId": "910GNTHOLTP",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Nunhead": [
+        {
+            "naptanId": "910GNUNHEAD",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "New Eltham": [
+        {
+            "naptanId": "910GNWELTHM",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Oakleigh Park": [
+        {
+            "naptanId": "910GOKLGHPK",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Orpington": [
+        {
+            "naptanId": "910GORPNGTN",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "London Paddington": [
+        {
+            "naptanId": "910GPADTON",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Palmers Green": [
+        {
+            "naptanId": "910GPALMRSG",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Petts Wood": [
+        {
+            "naptanId": "910GPETSWD",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Plumstead": [
+        {
+            "naptanId": "910GPLMS",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Ponders End": [
+        {
+            "naptanId": "910GPNDRSEN",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Penge East": [
+        {
+            "naptanId": "910GPNGEE",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Purley": [
+        {
+            "naptanId": "910GPURLEY",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Purley Oaks": [
+        {
+            "naptanId": "910GPURLEYO",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Putney": [
+        {
+            "naptanId": "910GPUTNEY",
+            "zone": "2/3",
+            "modes": "N"
+        }
+    ],
+    "Queenstown Road Battersea": [
+        {
+            "naptanId": "910GQTRDBAT",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "Raynes Park": [
+        {
+            "naptanId": "910GRAYNSPK",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Ravensbourne": [
+        {
+            "naptanId": "910GRBRN",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Riddlesdown": [
+        {
+            "naptanId": "910GRDLSDWN",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Reedham": [
+        {
+            "naptanId": "910GREEDHMS",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Rainham": [
+        {
+            "naptanId": "910GRNHAME",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "South Bermondsey": [
+        {
+            "naptanId": "910GSBRMNDS",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "South Croydon": [
+        {
+            "naptanId": "910GSCROYDN",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Sudbury Hill Harrow": [
+        {
+            "naptanId": "910GSDBRYHH",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Sudbury & Harrow Road": [
+        {
+            "naptanId": "910GSDBRYHR",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Sanderstead": [
+        {
+            "naptanId": "910GSDSD",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Selhurst": [
+        {
+            "naptanId": "910GSELHRST",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "South Greenford": [
+        {
+            "naptanId": "910GSGFORD",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "St Helier": [
+        {
+            "naptanId": "910GSHLIER",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Shortlands": [
+        {
+            "naptanId": "910GSHRTLND",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Sidcup": [
+        {
+            "naptanId": "910GSIDCUP",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Slade Green": [
+        {
+            "naptanId": "910GSLADEGN",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "South Merton": [
+        {
+            "naptanId": "910GSMERTON",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Sundridge Park": [
+        {
+            "naptanId": "910GSNDP",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "St Johns": [
+        {
+            "naptanId": "910GSTJOHNS",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "St Margarets": [
+        {
+            "naptanId": "910GSTMGTS",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "St Mary Cray": [
+        {
+            "naptanId": "910GSTMRYC",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "St Pancras International": [
+        {
+            "naptanId": "910GSTPADOM",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Streatham": [
+        {
+            "naptanId": "910GSTRETHM",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Streatham Common": [
+        {
+            "naptanId": "910GSTRHCOM",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Streatham Hill": [
+        {
+            "naptanId": "910GSTRHILL",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Strawberry Hill": [
+        {
+            "naptanId": "910GSTRWBYH",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Surbiton": [
+        {
+            "naptanId": "910GSURBITN",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Sutton": [
+        {
+            "naptanId": "910GSUTTON",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Sutton Common": [
+        {
+            "naptanId": "910GSUTTONC",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Sydenham Hill": [
+        {
+            "naptanId": "910GSYDNHMH",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Syon Lane": [
+        {
+            "naptanId": "910GSYONLA",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Teddington": [
+        {
+            "naptanId": "910GTEDNGTN",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "Thornton Heath": [
+        {
+            "naptanId": "910GTHTH",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Tolworth": [
+        {
+            "naptanId": "910GTOLWTH",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Tooting": [
+        {
+            "naptanId": "910GTOOTING",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Tulse Hill": [
+        {
+            "naptanId": "910GTULSEH",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Twickenham": [
+        {
+            "naptanId": "910GTWCKNHM",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Waddon": [
+        {
+            "naptanId": "910GWADDON",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Wallington": [
+        {
+            "naptanId": "910GWALNGTN",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Wandsworth Common": [
+        {
+            "naptanId": "910GWANDCMN",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "London Waterloo": [
+        {
+            "naptanId": "910GWATRLMN",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Westcombe Park": [
+        {
+            "naptanId": "910GWCOMBEP",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Woodmansterne": [
+        {
+            "naptanId": "910GWDMNSTR",
+            "zone": "6",
+            "modes": "N"
+        }
+    ],
+    "West Dulwich": [
+        {
+            "naptanId": "910GWDULWCH",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Wandsworth Town": [
+        {
+            "naptanId": "910GWDWTOWN",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Welling": [
+        {
+            "naptanId": "910GWELLING",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "Wembley Stadium": [
+        {
+            "naptanId": "910GWEMBLSM",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "West Hampstead Thameslink": [
+        {
+            "naptanId": "910GWHMPSTM",
+            "zone": "2",
+            "modes": "N"
+        }
+    ],
+    "Whitton": [
+        {
+            "naptanId": "910GWHTTON",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "Wimbledon Chase": [
+        {
+            "naptanId": "910GWIMLCHS",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Waterloo East": [
+        {
+            "naptanId": "910GWLOE",
+            "zone": "1",
+            "modes": "N"
+        }
+    ],
+    "Winchmore Hill": [
+        {
+            "naptanId": "910GWNMHILL",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "West Norwood": [
+        {
+            "naptanId": "910GWNORWOD",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Woolwich Dockyard": [
+        {
+            "naptanId": "910GWOLWCDY",
+            "zone": "3",
+            "modes": "N"
+        }
+    ],
+    "Worcester Park": [
+        {
+            "naptanId": "910GWRCSTRP",
+            "zone": "4",
+            "modes": "N"
+        }
+    ],
+    "West Sutton": [
+        {
+            "naptanId": "910GWSUTTON",
+            "zone": "5",
+            "modes": "N"
+        }
+    ],
+    "West Wickham": [
+        {
+            "naptanId": "910GWWICKHM",
+            "zone": "5",
+            "modes": "N"
+        }
+    ]
+}

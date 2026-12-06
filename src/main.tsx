@@ -92,15 +92,15 @@ const modeNames: Record<string, string> = {
 const fareTypeOptions: Concession[] = [
   { name: 'Adult', capStart: 'none', capKey: 'Adult' },
   { name: '18+ Student / Apprentice', capStart: 'none', capKey: 'Student-Apprentice' },
-  { name: '16+ Zip', capStart: 'none' },
-  { name: '11-15 Zip', capStart: 'none' },
-  { name: '5-10 Zip', capStart: 'none' },
+  { name: '16+ Zip', capStart: 'none', capKey: '16+Zip' },
+  { name: '11-15 Zip', capStart: 'none', capKey: '11-15Zip' },
+  { name: '5-10 Zip', capStart: 'none', capKey: '5-10Zip' },
   { name: 'Jobcentre Plus', capStart: 'none' },
 ];
 
 const railcardOptions: Concession[] = [
   { name: 'No railcard', capStart: 'none' },
-  { name: 'Railcards and Gold Cards', capStart: '09:30' },
+  { name: 'Railcards and Gold Cards', capStart: '09:30', capKey: 'Railcard' },
   { name: 'Disabled Persons Railcard', capStart: 'none' },
 ];
 
@@ -188,11 +188,12 @@ function FareResults({ result, start, end, addDays, onAdd }: {
   onAdd: (fare: Fare, route: FareRoute, period: string, day: number) => void;
 }) {
   const [peakPeriod, setPeakPeriod] = useState('Morning peak');
+  const [offPeakPeriod, setOffPeakPeriod] = useState('Off peak');
   if (!result) {
     return (
       <section className="fare-results fare-results-empty" aria-live="polite">
         <p className="eyebrow">Pay as you go</p>
-        <p className="empty-fares-copy">Select stations and click Find my fare to view routes and add journeys to your week.</p>
+        <p className="empty-fares-copy">Select stations and click 'Find single journey fare' to view routes and add journeys to your week.</p>
       </section>
     );
   }
@@ -209,7 +210,9 @@ function FareResults({ result, start, end, addDays, onAdd }: {
         <div className="fare-route" key={`${route.name}-${routeIndex}`}>
           <div className="fare-route-heading">
             <strong>{route.name}</strong>
-            {route.description && <span>{route.description}</span>}
+            {route.description && route.description.trim().toLowerCase() !== 'default route' && (
+              <span className="fare-route-description">{route.description}</span>
+            )}
           </div>
           <div className="fare-list">
             {[...route.fares].sort((a, b) => {
@@ -227,14 +230,20 @@ function FareResults({ result, start, end, addDays, onAdd }: {
                 <div className="fare-card-footer">
                   <div className="fare-card-controls">
                     <strong className="fare-price">£{fare.cost}</strong>
-                    {fare.time.toLowerCase() === 'peak' && <select className="fare-period-select" value={peakPeriod} onChange={(event) => setPeakPeriod(event.target.value)} aria-label="Peak period">
+                    {normalizedPeriod(fare.time) === 'peak' && <select className="fare-period-select" value={peakPeriod} onChange={(event) => setPeakPeriod(event.target.value)} aria-label="Peak period">
                       <option>Morning peak</option>
                       <option>Evening peak</option>
                     </select>}
+                    {normalizedPeriod(fare.time) === 'off peak' && <select className="fare-period-select" value={offPeakPeriod} onChange={(event) => setOffPeakPeriod(event.target.value)} aria-label="Off-peak period">
+                      <option>Off peak</option>
+                      <option>Off peak (before 06:30)</option>
+                    </select>}
                     {start && end && <div className="add-day-buttons">{addDays.map(({ label, day }) => {
-                      const isPeakCard = fare.time.toLowerCase() === 'peak';
+                      const isPeakCard = normalizedPeriod(fare.time) === 'peak';
+                      const isOffPeakCard = normalizedPeriod(fare.time) === 'off peak';
+                      const chosenPeriod = isPeakCard ? peakPeriod : isOffPeakCard ? offPeakPeriod : fare.time;
                       const weekendDisabled = isPeakCard && isWeekendDay(day);
-                      return <button type="button" className="add-fare" key={day} disabled={weekendDisabled} onClick={() => onAdd(fare, route, isPeakCard ? peakPeriod : fare.time, day)}>Add to {label.slice(0, 3)}</button>;
+                      return <button type="button" className="add-fare" key={day} disabled={weekendDisabled} onClick={() => onAdd(fare, route, chosenPeriod, day)}>Add to {label.slice(0, 3)}</button>;
                     })}</div>}
                   </div>
                 </div>
@@ -296,7 +305,7 @@ function normalizedPeriod(period: string) {
 function fareMatchesPeriod(fare: Fare, period: string) {
   const requested = normalizedPeriod(period);
   const text = normalizedPeriod(`${fare.time} ${fare.message}`);
-  if (requested === 'off peak') return text.includes('off peak');
+  if (requested === 'off peak' || requested === 'off peak (before 06:30)') return text.includes('off peak');
   if (requested === 'morning peak') return text.includes('morning') || text.includes('06:30') || text.includes('09:30') || text.includes('0630') || text.includes('0930');
   if (requested === 'evening peak') return text.includes('evening') || text.includes('16:00') || text.includes('19:00') || text.includes('1600') || text.includes('1900');
   return text.includes(requested);
@@ -313,8 +322,8 @@ function chooseFare(
 ) {
   const matchedRoute = route
     ? result.routes.find((candidate) => candidate.name === route.name && candidate.description === route.description)
-      ?? result.routes.find((candidate) => candidate.description === route.description)
-      ?? result.routes.find((candidate) => candidate.name === route.name)
+    ?? result.routes.find((candidate) => candidate.description === route.description)
+    ?? result.routes.find((candidate) => candidate.name === route.name)
     : undefined;
   const targetRoutes = matchedRoute ? [matchedRoute] : result.routes;
   const fares = targetRoutes.flatMap((item) => item.fares);
@@ -353,15 +362,16 @@ function isWeekendDay(day: number) {
 
 function normalizeDisplayPeriod(period: string) {
   const normalized = normalizedPeriod(period);
+  if (normalized === 'off peak (before 06:30)') return 'Off peak (before 06:30)';
   if (normalized === 'off peak') return 'Off peak';
-  if (normalized === 'morning peak') return 'Morning peak';
+  if (normalized === 'morning peak' || normalized === 'peak') return 'Morning peak';
   if (normalized === 'evening peak') return 'Evening peak';
   return period;
 }
 
 function isPeakCapPeriod(period: string) {
   const normalized = normalizedPeriod(period);
-  return normalized === 'morning peak' || normalized === 'peak';
+  return normalized === 'morning peak' || normalized === 'peak' || normalized === 'off peak (before 06:30)';
 }
 
 function toPence(amount: number) {
@@ -372,12 +382,13 @@ function cappedJourneys(
   entries: Journey[],
   dailyCap: number | undefined,
   busDailyCap: number | undefined,
+  excludePeakRailFromCap = false,
 ) {
   let remainingPence = dailyCap !== undefined ? toPence(dailyCap) : Infinity;
   let busRemainingPence = busDailyCap !== undefined ? toPence(busDailyCap) : Infinity;
   return entries.map((journey) => {
     const costPence = toPence(journey.cost);
-    if (journey.capExcluded) {
+    if (journey.capExcluded || (excludePeakRailFromCap && journey.zones && isPeakCapPeriod(journey.time))) {
       return { journey, charged: costPence / 100 };
     }
     const maxPence = journey.mode === 'Bus'
@@ -402,17 +413,53 @@ function summarizeDay(
 
   let dailyCap: number | undefined;
   let capLabel: string | undefined;
+  let chargedJourneys = cappedJourneys(dayJourneys, undefined, busDailyCap);
+
   if (zonedJourneys.length > 0) {
     const dayZone = zonedJourneys.reduce((zone, journey) => Math.max(zone, highestZone(journey.zones)), 2);
-    const periodKey = !isWeekendDay(day) && zonedJourneys.some((journey) => isPeakCapPeriod(journey.time)) ? 'peak' : 'off-peak';
-    dailyCap = concessionCaps?.rail?.[periodKey]?.[`1-${dayZone}`];
-    capLabel = `Zones 1–${dayZone} (${periodKey})`;
+    const hasPeakRail = !isWeekendDay(day) && zonedJourneys.some((journey) => isPeakCapPeriod(journey.time));
+    const peakCap = concessionCaps?.rail?.peak?.[`1-${dayZone}`];
+    const offPeakCap = concessionCaps?.rail?.['off-peak']?.[`1-${dayZone}`];
+
+    if (!hasPeakRail) {
+      dailyCap = offPeakCap;
+      capLabel = `Zones 1–${dayZone} (off-peak)`;
+      chargedJourneys = cappedJourneys(dayJourneys, dailyCap, busDailyCap);
+    } else {
+      const peakCharged = cappedJourneys(dayJourneys, peakCap, busDailyCap);
+      const peakEligiblePence = peakCharged
+        .filter((item) => !item.journey.capExcluded)
+        .reduce((sum, item) => sum + toPence(item.charged), 0);
+
+      const offPeakPlusCharged = offPeakCap !== undefined
+        ? cappedJourneys(dayJourneys, offPeakCap, busDailyCap, true)
+        : undefined;
+      const offPeakPlusEligiblePence = offPeakPlusCharged
+        ?.filter((item) => !item.journey.capExcluded)
+        .reduce((sum, item) => sum + toPence(item.charged), 0);
+
+      if (
+        offPeakPlusCharged &&
+        offPeakPlusEligiblePence !== undefined &&
+        offPeakPlusEligiblePence < peakEligiblePence
+      ) {
+        const peakRailPence = zonedJourneys
+          .filter((journey) => isPeakCapPeriod(journey.time))
+          .reduce((sum, journey) => sum + toPence(journey.cost), 0);
+        dailyCap = (peakRailPence + toPence(offPeakCap!)) / 100;
+        capLabel = `Zones 1–${dayZone} (off-peak cap + peak extension)`;
+        chargedJourneys = offPeakPlusCharged;
+      } else {
+        dailyCap = peakCap;
+        capLabel = `Zones 1–${dayZone} (peak)`;
+        chargedJourneys = peakCharged;
+      }
+    }
   } else if (busJourneys.length > 0) {
     dailyCap = busDailyCap;
     capLabel = 'Bus only';
+    chargedJourneys = cappedJourneys(dayJourneys, dailyCap, busDailyCap);
   }
-
-  const chargedJourneys = cappedJourneys(dayJourneys, dailyCap, busDailyCap);
   const eligibleTotalPence = chargedJourneys
     .filter((item) => !item.journey.capExcluded)
     .reduce((sum, item) => sum + toPence(item.charged), 0);
@@ -444,7 +491,7 @@ function minPenceOf(values: Array<number | undefined>) {
   return available.length >= 2 ? Math.min(...available) : undefined;
 }
 
-function BudgetLedger({ journeys, caps, concession, firstDay, onFirstDayChange, onMove, onPeriodChange, onDuplicate, onReverse, onRemove, onResetDay, onResetAll, onAddBus }: {
+function BudgetLedger({ journeys, caps, concession, firstDay, onFirstDayChange, onMove, onPeriodChange, onRenameBus, onDuplicate, onReverse, onRemove, onResetDay, onResetAll, onAddBus }: {
   journeys: Journey[];
   caps: CapData | null;
   concession: Concession;
@@ -452,6 +499,7 @@ function BudgetLedger({ journeys, caps, concession, firstDay, onFirstDayChange, 
   onFirstDayChange: (day: number) => void;
   onMove: (id: number, day: number) => void;
   onPeriodChange: (id: number, period: string) => void;
+  onRenameBus: (id: number, label: string) => void;
   onDuplicate: (journey: Journey) => void;
   onReverse: (journey: Journey) => void;
   onRemove: (id: number) => void;
@@ -501,7 +549,21 @@ function BudgetLedger({ journeys, caps, concession, firstDay, onFirstDayChange, 
                       const periodValue = isBus ? journey.time : normalizeDisplayPeriod(journey.time);
                       return (
                         <div className="journey-row" key={journey.id}>
-                          <div><strong>{journey.from} {journey.to && <span>to</span>} {journey.to}</strong><small>{journey.mode}{journey.zones ? ` · Zone${journey.zones.includes('-') ? 's' : ''} ${journey.zones}` : ''} · {periodValue}{journey.capExcluded ? ' · Not included in caps' : ''}{journey.message ? ` · ${journey.message}` : ''}</small></div>
+                          <div>
+                            {isBus ? (
+                              <input
+                                type="text"
+                                className="bus-label-input"
+                                value={journey.from === 'Bus journey' ? '' : journey.from}
+                                placeholder="Bus journey (type to add route)"
+                                aria-label="Bus route label"
+                                onChange={(event) => onRenameBus(journey.id, event.target.value)}
+                              />
+                            ) : (
+                              <strong>{journey.from} {journey.to && <span>to</span>} {journey.to}</strong>
+                            )}
+                            <small>{journey.mode}{journey.zones ? ` · Zone${journey.zones.includes('-') ? 's' : ''} ${journey.zones}` : ''} · {periodValue}{journey.capExcluded ? ' · Not included in caps' : ''}{journey.message ? ` · ${journey.message}` : ''}</small>
+                          </div>
                           <div className="journey-right">
                             <div className="journey-actions">
                               <div className="journey-actions-row">
@@ -514,7 +576,8 @@ function BudgetLedger({ journeys, caps, concession, firstDay, onFirstDayChange, 
                                       <option value="Morning peak" disabled={weekend}>Morning peak</option>
                                       <option value="Evening peak" disabled={weekend}>Evening peak</option>
                                       <option value="Off peak">Off peak</option>
-                                      {periodValue !== 'Morning peak' && periodValue !== 'Evening peak' && periodValue !== 'Off peak' && (
+                                      <option value="Off peak (before 06:30)" disabled={weekend}>Off peak (before 06:30)</option>
+                                      {periodValue !== 'Morning peak' && periodValue !== 'Evening peak' && periodValue !== 'Off peak' && periodValue !== 'Off peak (before 06:30)' && (
                                         <option value={periodValue}>{periodValue}</option>
                                       )}
                                     </>
@@ -557,13 +620,15 @@ function BudgetLedger({ journeys, caps, concession, firstDay, onFirstDayChange, 
   );
 }
 
-function BudgetSummary({ journeys, caps, concession, firstDay }: {
+function BudgetSummary({ journeys, caps, concession, fareType, firstDay }: {
   journeys: Journey[];
   caps: CapData | null;
   concession: Concession;
+  fareType: Concession;
   firstDay: number;
 }) {
-  const concessionCaps = getConcessionCaps(caps, concession);
+  const dailyCaps = getConcessionCaps(caps, concession);
+  const seasonCaps = getConcessionCaps(caps, fareType);
   const days = Array.from({ length: 7 }, (_, index) => (firstDay + index) % 7);
   const eligibleJourneys = journeys.filter((journey) => !journey.capExcluded);
   const zonedJourneys = eligibleJourneys.filter((journey) => journey.zones);
@@ -573,9 +638,9 @@ function BudgetSummary({ journeys, caps, concession, firstDay }: {
   const capKey = `1-${highest}`;
   const isRail = zonedJourneys.length > 0;
   const zoneLabel = `Zones ${capKey.replace('-', '–')}`;
-  const weeklyTravelcardPrice = !hasEligible ? undefined : isRail ? concessionCaps?.rail?.weekly?.[capKey] : concessionCaps?.bus?.weekly;
-  const monthlyTravelcardPrice = !hasEligible ? undefined : isRail ? concessionCaps?.rail?.monthly?.[capKey] : concessionCaps?.bus?.monthly;
-  const daySummaries = days.map((day) => summarizeDay(day, journeys.filter((journey) => journey.day === day), concessionCaps));
+  const weeklyTravelcardPrice = !hasEligible ? undefined : isRail ? seasonCaps?.rail?.weekly?.[capKey] : seasonCaps?.bus?.weekly;
+  const monthlyTravelcardPrice = !hasEligible ? undefined : isRail ? seasonCaps?.rail?.monthly?.[capKey] : seasonCaps?.bus?.monthly;
+  const daySummaries = days.map((day) => summarizeDay(day, journeys.filter((journey) => journey.day === day), dailyCaps));
   const totalPence = daySummaries.reduce((sum, summary) => sum + summary.dayTotalPence, 0);
   const eligibleTotalPence = daySummaries.reduce((sum, summary) => sum + summary.eligibleTotalPence, 0);
   const excludedTotalPence = daySummaries.reduce((sum, summary) => sum + summary.excludedTotalPence, 0);
@@ -593,9 +658,9 @@ function BudgetSummary({ journeys, caps, concession, firstDay }: {
     const windowZoned = windowEligible.filter((journey) => journey.zones);
     if (windowZoned.length > 0) {
       const windowZone = windowZoned.reduce((zone, journey) => Math.max(zone, highestZone(journey.zones)), 2);
-      return concessionCaps?.rail?.weekly?.[`1-${windowZone}`];
+      return seasonCaps?.rail?.weekly?.[`1-${windowZone}`];
     }
-    return concessionCaps?.bus?.weekly;
+    return seasonCaps?.bus?.weekly;
   });
   const weeklyPaygCapPrice = windowCaps.length > 0 && windowCaps.every((cap) => cap !== undefined)
     ? windowCaps.reduce<number>((sum, cap) => sum + cap!, 0)
@@ -905,8 +970,8 @@ function App() {
         </section>
         <FareResults result={result} start={start} end={end} addDays={addDays} onAdd={addJourney} />
       </div>
-      <BudgetLedger journeys={journeys} caps={caps} concession={concession} firstDay={firstDay} onFirstDayChange={setFirstDay} onMove={moveJourney} onPeriodChange={changePeriod} onDuplicate={duplicateJourney} onReverse={reverseJourney} onRemove={(id) => setJourneys((current) => current.filter((journey) => journey.id !== id))} onResetDay={(day) => setJourneys((current) => current.filter((journey) => journey.day !== day))} onResetAll={() => setJourneys([])} onAddBus={addBus} />
-      <BudgetSummary journeys={journeys} caps={caps} concession={concession} firstDay={firstDay} />
+      <BudgetLedger journeys={journeys} caps={caps} concession={concession} firstDay={firstDay} onFirstDayChange={setFirstDay} onMove={moveJourney} onPeriodChange={changePeriod} onRenameBus={(id, label) => setJourneys((current) => current.map((journey) => journey.id === id ? { ...journey, from: label || 'Bus journey' } : journey))} onDuplicate={duplicateJourney} onReverse={reverseJourney} onRemove={(id) => setJourneys((current) => current.filter((journey) => journey.id !== id))} onResetDay={(day) => setJourneys((current) => current.filter((journey) => journey.day !== day))} onResetAll={() => setJourneys([])} onAddBus={addBus} />
+      <BudgetSummary journeys={journeys} caps={caps} concession={concession} fareType={fareType} firstDay={firstDay} />
     </main>
   );
 }
