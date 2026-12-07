@@ -1,5 +1,6 @@
 import { StrictMode, useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { Analytics } from "@vercel/analytics/next"
 import './styles.css';
 
 type StationGateline = {
@@ -976,6 +977,7 @@ function App() {
 
   return (
     <main>
+      <Analytics />
       <header className="topbar">
         <div className="topbar-title">
           <h1>London fare capper</h1>
